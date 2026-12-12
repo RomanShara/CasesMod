@@ -18,12 +18,13 @@ mod/
 *.7z
 *.rar
 
-# Images and screenshots
+# Images and screenshots (except docs/screenshots)
 *.png
 *.jpg
 *.jpeg
 *.gif
 *.bmp
+!docs/screenshots/*.png
 
 # Build artifacts
 bin/
