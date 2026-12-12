@@ -24,11 +24,22 @@ namespace CasesMod
 
 		public static Result Deliver(RewardDef r, CaseDef c)
 		{
+			return DeliverTo(PlayerAccess.Player, r, c);
+		}
+
+		// Серверный путь: адресат явно передан, мода не зависит от локального игрока.
+		public static Result DeliverTo(EntityPlayer p, RewardDef r, CaseDef c)
+		{
 			var res = new Result { Place = DeliveryPlace.Failed, BoostLines = new string[0], Count = r != null ? r.Count : 0 };
 			try
 			{
 				if (r == null || string.IsNullOrEmpty(r.Name)) { Log.Out("[CasesMod][give] пустая награда"); return res; }
 				res.ItemName = r.Name;
+				if (ModItemScanner.IsDeveloperItem(r.Name))
+				{
+					Log.Out("[CasesMod][give] dev/admin предмет заблокирован: " + r.Name);
+					return res;
+				}
 
 				var iv = ItemClass.GetItem(r.Name, false);
 				if (iv == null || iv.IsEmpty()) { Log.Out("[CasesMod][give] предмет не найден: " + r.Name); return res; }
@@ -46,9 +57,8 @@ namespace CasesMod
 
 				res.Boosted = MagnitudeStatsService.TryBoost(iv, c != null ? c.BoostChance : 0, out res.BoostLines);
 
-				var left = new ItemStack(iv, r.Count);
-				var p = PlayerAccess.Player;
-				if (p == null) { Log.Out("[CasesMod][give] нет игрока"); return res; }
+			var left = new ItemStack(iv, r.Count);
+			if (p == null) { Log.Out("[CasesMod][give] нет игрока"); return res; }
 
 				// AddItem расходует переданный стак: при частичном добавлении
 				// left.count уменьшается. Поэтому пояс и дроп получают ОСТАТОК,
@@ -68,7 +78,7 @@ namespace CasesMod
 
 				if (bagOk) res.Place = DeliveryPlace.Bag;
 				else if (beltOk) res.Place = DeliveryPlace.Belt;
-				else if (left.count > 0) res.Place = DropAtFeet(left) ? DeliveryPlace.Dropped : DeliveryPlace.Failed;
+				else if (left.count > 0) res.Place = DropAtFeet(p, left) ? DeliveryPlace.Dropped : DeliveryPlace.Failed;
 				else res.Place = DeliveryPlace.Bag; // всё разместилось частично, но разместилось
 
 				res.Delivered = res.Place != DeliveryPlace.Failed;
@@ -88,9 +98,13 @@ namespace CasesMod
 		// Дроп рядом с игроком при переполнении инвентаря.
 		public static bool DropAtFeet(ItemStack stack)
 		{
+			return DropAtFeet(PlayerAccess.Player, stack);
+		}
+
+		public static bool DropAtFeet(EntityPlayer p, ItemStack stack)
+		{
 			try
 			{
-				var p = PlayerAccess.Player;
 				var gm = GameManager.Instance;
 				var world = gm != null ? gm.World : null;
 				if (p == null || world == null || stack == null) return false;
@@ -129,9 +143,13 @@ namespace CasesMod
 
 		public static void GiveSkillPoints(int n)
 		{
+			GiveSkillPointsTo(PlayerAccess.Player, n);
+		}
+
+		public static void GiveSkillPointsTo(EntityPlayer p, int n)
+		{
 			try
 			{
-				var p = PlayerAccess.Player;
 				if (p == null || p.Progression == null) return;
 				p.Progression.SkillPoints += n;
 				Log.Out("[CasesMod][give] skillpoints x" + n + " -> Progression");
@@ -141,9 +159,13 @@ namespace CasesMod
 
 		public static bool GiveBuff(string buff)
 		{
+			return GiveBuffTo(PlayerAccess.Player, buff);
+		}
+
+		public static bool GiveBuffTo(EntityPlayer p, string buff)
+		{
 			try
 			{
-				var p = PlayerAccess.Player;
 				if (p == null || p.Buffs == null) { Log.Out("[CasesMod][give] нет Buffs для " + buff); return false; }
 				p.Buffs.AddBuff(buff);
 				Log.Out("[CasesMod][give] buff:" + buff + " -> Buffs");

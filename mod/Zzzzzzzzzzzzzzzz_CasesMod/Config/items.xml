@@ -1,0 +1,179 @@
+<configs>
+	<append xpath="/items">
+		<item name="caseTokenCommon">
+			<property name="Tags" value="caseToken"/>
+			<property name="HoldType" value="45"/>
+			<property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+			<property name="Material" value="MresourceScrapBrassSmall"/>
+			<property name="Weight" value="1"/>
+			<property name="Stacknumber" value="100"/>
+			<property name="EconomicValue" value="50"/>
+			<property name="SellableToTrader" value="false"/>
+			<property name="CustomIcon" value="caseTokenCommon"/>
+			<property name="SoundPickup" value="coins_grab"/>
+			<property name="SoundPlace" value="coins_place"/>
+			<property name="DescriptionKey" value="caseTokenCommonDesc"/>
+			<property class="Action0">
+				<property name="Class" value="OpenBundle"/>
+				<property name="Consume" value="false"/>
+				<property name="Delay" value="0"/>
+			</property>
+		</item>
+		<item name="caseCommon">
+			<property name="Tags" value="caseTier"/>
+			<property name="HoldType" value="45"/>
+			<property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+			<property name="Material" value="MresourceScrapBrassSmall"/>
+			<property name="Weight" value="2"/>
+			<property name="Stacknumber" value="10"/>
+			<property name="EconomicValue" value="100"/>
+			<property name="SellableToTrader" value="false"/>
+			<property name="CustomIcon" value="caseCommon"/>
+			<property name="SoundPickup" value="ammobox_grab"/>
+			<property name="SoundPlace" value="ammobox_place"/>
+			<property name="DescriptionKey" value="caseCommonDesc"/>
+		</item>
+		<item name="caseTokenUncommon">
+			<property name="Tags" value="caseToken"/>
+			<property name="HoldType" value="45"/>
+			<property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+			<property name="Material" value="MresourceScrapBrassSmall"/>
+			<property name="Weight" value="1"/>
+			<property name="Stacknumber" value="100"/>
+			<property name="EconomicValue" value="150"/>
+			<property name="SellableToTrader" value="false"/>
+			<property name="CustomIcon" value="caseTokenUncommon"/>
+			<property name="SoundPickup" value="coins_grab"/>
+			<property name="SoundPlace" value="coins_place"/>
+			<property name="DescriptionKey" value="caseTokenUncommonDesc"/>
+			<property class="Action0">
+				<property name="Class" value="OpenBundle"/>
+				<property name="Consume" value="false"/>
+				<property name="Delay" value="0"/>
+			</property>
+		</item>
+		<item name="caseUncommon">
+			<property name="Tags" value="caseTier"/>
+			<property name="HoldType" value="45"/>
+			<property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+			<property name="Material" value="MresourceScrapBrassSmall"/>
+			<property name="Weight" value="2"/>
+			<property name="Stacknumber" value="10"/>
+			<property name="EconomicValue" value="300"/>
+			<property name="SellableToTrader" value="false"/>
+			<property name="CustomIcon" value="caseUncommon"/>
+			<property name="SoundPickup" value="ammobox_grab"/>
+			<property name="SoundPlace" value="ammobox_place"/>
+			<property name="DescriptionKey" value="caseUncommonDesc"/>
+		</item>
+		<item name="caseTokenRare">
+			<property name="Tags" value="caseToken"/>
+			<property name="HoldType" value="45"/>
+			<property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+			<property name="Material" value="MresourceScrapBrassSmall"/>
+			<property name="Weight" value="1"/>
+			<property name="Stacknumber" value="100"/>
+			<property name="EconomicValue" value="400"/>
+			<property name="SellableToTrader" value="false"/>
+			<property name="CustomIcon" value="caseTokenRare"/>
+			<property name="SoundPickup" value="coins_grab"/>
+			<property name="SoundPlace" value="coins_place"/>
+			<property name="DescriptionKey" value="caseTokenRareDesc"/>
+			<property class="Action0">
+				<property name="Class" value="OpenBundle"/>
+				<property name="Consume" value="false"/>
+				<property name="Delay" value="0"/>
+			</property>
+		</item>
+		<item name="caseRare">
+			<property name="Tags" value="caseTier"/>
+			<property name="HoldType" value="45"/>
+			<property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+			<property name="Material" value="MresourceScrapBrassSmall"/>
+			<property name="Weight" value="2"/>
+			<property name="Stacknumber" value="10"/>
+			<property name="EconomicValue" value="800"/>
+			<property name="SellableToTrader" value="false"/>
+			<property name="CustomIcon" value="caseRare"/>
+			<property name="SoundPickup" value="ammobox_grab"/>
+			<property name="SoundPlace" value="ammobox_place"/>
+			<property name="DescriptionKey" value="caseRareDesc"/>
+		</item>
+		<item name="caseTokenLegendary">
+			<property name="Tags" value="caseToken"/>
+			<property name="HoldType" value="45"/>
+			<property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+			<property name="Material" value="MresourceScrapBrassSmall"/>
+			<property name="Weight" value="1"/>
+			<property name="Stacknumber" value="100"/>
+			<property name="EconomicValue" value="1000"/>
+			<property name="SellableToTrader" value="false"/>
+			<property name="CustomIcon" value="caseTokenLegendary"/>
+			<property name="SoundPickup" value="coins_grab"/>
+			<property name="SoundPlace" value="coins_place"/>
+			<property name="DescriptionKey" value="caseTokenLegendaryDesc"/>
+			<property class="Action0">
+				<property name="Class" value="OpenBundle"/>
+				<property name="Consume" value="false"/>
+				<property name="Delay" value="0"/>
+			</property>
+		</item>
+		<item name="caseLegendary">
+			<property name="Tags" value="caseTier"/>
+			<property name="HoldType" value="45"/>
+			<property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+			<property name="Material" value="MresourceScrapBrassSmall"/>
+			<property name="Weight" value="2"/>
+			<property name="Stacknumber" value="10"/>
+			<property name="EconomicValue" value="2000"/>
+			<property name="SellableToTrader" value="false"/>
+			<property name="CustomIcon" value="caseLegendary"/>
+			<property name="SoundPickup" value="ammobox_grab"/>
+			<property name="SoundPlace" value="ammobox_place"/>
+			<property name="DescriptionKey" value="caseLegendaryDesc"/>
+		</item>
+		<item name="caseTokenEpic">
+			<property name="Tags" value="caseToken"/>
+			<property name="HoldType" value="45"/>
+			<property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+			<property name="Material" value="MresourceScrapBrassSmall"/>
+			<property name="Weight" value="1"/>
+			<property name="Stacknumber" value="100"/>
+			<property name="EconomicValue" value="2500"/>
+			<property name="SellableToTrader" value="false"/>
+			<property name="CustomIcon" value="caseTokenEpic"/>
+			<property name="SoundPickup" value="coins_grab"/>
+			<property name="SoundPlace" value="coins_place"/>
+			<property name="DescriptionKey" value="caseTokenEpicDesc"/>
+			<property class="Action0">
+				<property name="Class" value="OpenBundle"/>
+				<property name="Consume" value="false"/>
+				<property name="Delay" value="0"/>
+			</property>
+		</item>
+		<item name="caseEpic">
+			<property name="Tags" value="caseTier"/>
+			<property name="HoldType" value="45"/>
+			<property name="Meshfile" value="@:Other/Items/Misc/sackPrefab.prefab"/>
+			<property name="DropMeshfile" value="@:Other/Items/Misc/sack_droppedPrefab.prefab"/>
+			<property name="Material" value="MresourceScrapBrassSmall"/>
+			<property name="Weight" value="2"/>
+			<property name="Stacknumber" value="10"/>
+			<property name="EconomicValue" value="5000"/>
+			<property name="SellableToTrader" value="false"/>
+			<property name="CustomIcon" value="caseEpic"/>
+			<property name="SoundPickup" value="ammobox_grab"/>
+			<property name="SoundPlace" value="ammobox_place"/>
+			<property name="DescriptionKey" value="caseEpicDesc"/>
+		</item>
+	</append>
+</configs>

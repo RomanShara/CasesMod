@@ -1,7 +1,9 @@
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using HarmonyLib;
 using UnityEngine;
+using UnityEngine.Scripting;
 
 namespace CasesMod
 {
@@ -87,6 +89,9 @@ namespace CasesMod
 				if (PlayerAccess.CountOf(c.CaseItem) <= 0)
 				{
 					PlayerAccess.Tooltip(PlayerAccess.Loc("caseNeedCase"));
+					// Окно всё равно открываем: игрок может смотреть состав,
+					// обменивать жетоны и кейсы даже без кейса для прокрута.
+					CaseOverlay.OpenMenu(tier);
 					return false;
 				}
 				return true;
@@ -131,6 +136,7 @@ namespace CasesMod
 	// Просмотр кейсов, состава и шансов. Крутить НЕ умеет by design: спин только
 	// через Use жетона (иначе команда становилась бы обходом живого флоу).
 	// Ничего не списывает и не выдаёт: вызывать безопасно в любой момент.
+	[Preserve]
 	public class CaseCommand : ConsoleCmdAbstract
 	{
 		public override string[] getCommands() { return new[] { "case" }; }
@@ -165,6 +171,7 @@ namespace CasesMod
 	}
 
 	// Админская выдача жетонов и кейсов для тестов. Только админ.
+	[Preserve]
 	public class CaseGiveCommand : ConsoleCmdAbstract
 	{
 		public override string[] getCommands() { return new[] { "casegive" }; }
@@ -276,4 +283,67 @@ namespace CasesMod
 			try { SdtdConsole.Instance.Output(s); } catch { }
 		}
 	}
+
+	// Общий вывод команд 3.0. Консоль сервера и клиентский чат
+	// используют один и тот же путь, поэтому ошибки не роняют команду.
+	internal static class CaseCmd
+	{
+		public static void Say(string s)
+		{
+			if (string.IsNullOrEmpty(s)) return;
+			try { SdtdConsole.Instance.Output(s); } catch { }
+		}
+	}
+
+	[Preserve]
+	public class CaseReloadCommand : ConsoleCmdAbstract
+	{
+		public override string[] getCommands() { return new[] { "casereload" }; }
+		public override string getDescription() { return "CASE ROULETTE: reload loot rates"; }
+		public override string getHelp()
+		{
+			return "casereload - reload Config/WorldLootConfig.xml and the save copy.\n" +
+				"Case pools and the item scanner still need a world restart.";
+		}
+		public override void Execute(List<string> _params, CommandSenderInfo _senderInfo)
+		{
+			try
+			{
+				CaseConfig.ReloadWorldLoot();
+				CaseCmd.Say("Loot rates reloaded. Case pools and scanner need a world restart.");
+			}
+			catch (Exception ex) { CaseCmd.Say("casereload: " + ex.Message); }
+		}
+	}
+
+	[Preserve]
+	public class CaseStatsCommand : ConsoleCmdAbstract
+	{
+		public override string[] getCommands() { return new[] { "casestats" }; }
+		public override string getDescription() { return "CASE ROULETTE: progress, pity and collection"; }
+		public override string getHelp() { return "casestats - show your Case Roulette progress."; }
+		public override void Execute(List<string> _params, CommandSenderInfo _senderInfo)
+		{
+			try { CaseCmd.Say(CaseProgress.StatsText()); }
+			catch (Exception ex) { CaseCmd.Say("casestats: " + ex.Message); }
+		}
+	}
+
+	[Preserve]
+	public class CaseScanCommand : ConsoleCmdAbstract
+	{
+		public override string[] getCommands() { return new[] { "casescan" }; }
+		public override string getDescription() { return "CASE ROULETTE: scanner summary"; }
+		public override string getHelp() { return "casescan - print the scanner summary and tier counts."; }
+		public override void Execute(List<string> _params, CommandSenderInfo _senderInfo)
+		{
+			try
+			{
+				CaseCmd.Say("CasesMod scanner: " + ModItemScanner.Summary);
+				CaseCmd.Say(ModItemScanner.ShortSummary);
+			}
+			catch (Exception ex) { CaseCmd.Say("casescan: " + ex.Message); }
+		}
+	}
+
 }

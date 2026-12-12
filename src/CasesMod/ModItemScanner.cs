@@ -44,6 +44,9 @@ namespace CasesMod
 						(list == null ? "= null" : "пуст") + "), попытка " + retries + ": повтор позже");
 					return; // не помечаем scanned: попробуем позже
 				}
+				// Курируемые пулы могли получить dev-предмет из конфига или
+				// старой версии. Чистим их до сканирования и до первого спина.
+				PurgeDeveloperRewards();
 				scanned = true;
 				BuildKnown();
 				int accepted = 0, rejected = 0;
@@ -65,6 +68,10 @@ namespace CasesMod
 					if (known.Contains(n)) { rejected++; Bump(reasons, "уже в курируемом пуле"); continue; }
 					if (CaseConfig.DisabledItems.Contains(n)) { rejected++; Bump(reasons, "отключён в конфиге"); continue; }
 					if (!CaseConfig.ForcedItems.Contains(n) && IsBlacklisted(n)) { rejected++; Bump(reasons, "чёрный список"); continue; }
+
+					// Dev/Console предметы не должны попадать в пул ни при каких
+					// условиях, даже если запись принудительно добавлена в конфиг.
+					if (IsDeveloperCreativeMode(ic)) { rejected++; Bump(reasons, "dev/console предмет"); continue; }
 
 					// Блоки и пропы, не награды. Это главный источник мусора: у блока
 					// тоже есть ItemClass, и он проходил все остальные фильтры.
@@ -461,8 +468,24 @@ namespace CasesMod
 		{
 			if (string.IsNullOrEmpty(name) || string.IsNullOrEmpty(CaseConfig.ScannerBlacklist)) return false;
 			string lowerName = name.ToLowerInvariant();
+			var tokens = TokensOf(name);
+			foreach (var part in CaseConfig.ScannerBlacklist.Split(','))
+			{
+				string p = part.Trim().ToLowerInvariant();
+				if (p.Length == 0) continue;
+				// Префикс имени (покрывает и записи вида casemod_xxx).
+				if (lowerName.StartsWith(p)) return true;
+				foreach (var t in tokens)
+					if (t == p) return true;
+			}
+			return false;
+		}
+
+		// Имена разбиваются по разделителям и границам camelCase.
+		private static List<string> TokensOf(string name)
+		{
 			var tokens = new List<string>();
-			foreach (var part in lowerName.Split(new[] { '_', '-', '.', ' ', '/', '(', ')' },
+			foreach (var part in name.ToLowerInvariant().Split(new[] { '_', '-', '.', ' ', '/', '(', ')' },
 				StringSplitOptions.RemoveEmptyEntries))
 				tokens.Add(part);
 			var word = new System.Text.StringBuilder();
@@ -476,17 +499,75 @@ namespace CasesMod
 				word.Append(ch);
 			}
 			if (word.Length > 0) tokens.Add(word.ToString().ToLowerInvariant());
+			return tokens;
+		}
 
-			foreach (var part in CaseConfig.ScannerBlacklist.Split(','))
-			{
-				string p = part.Trim().ToLowerInvariant();
-				if (p.Length == 0) continue;
-				// Префикс имени (покрывает и записи вида casemod_xxx).
-				if (lowerName.StartsWith(p)) return true;
-				foreach (var t in tokens)
-					if (t == p) return true;
-			}
+		private static bool HasAdminToken(string name)
+		{
+			if (string.IsNullOrEmpty(name)) return false;
+			if (name.StartsWith("admin", StringComparison.OrdinalIgnoreCase)) return true;
+			foreach (var t in TokensOf(name))
+				if (t == "admin") return true;
 			return false;
+		}
+
+		// Dev и Console: служебные предметы для разработчиков и консоли.
+		// Обычные Player-предметы и предметы без свойства сюда не попадают.
+		private static bool IsDeveloperCreativeMode(ItemClass ic)
+		{
+			if (ic == null) return false;
+			try
+			{
+				var cm = ic.CreativeMode;
+				return cm == EnumCreativeMode.Dev || cm == EnumCreativeMode.Console;
+			}
+			catch { return false; }
+		}
+
+		// Проверка по имени для курируемых пулов и страховки выдачи.
+		public static bool IsDeveloperItem(string name)
+		{
+			if (string.IsNullOrEmpty(name)) return false;
+			ItemClass ic = null;
+			try { ic = ItemClass.GetItemClass(name, false); } catch { }
+			if (IsDeveloperCreativeMode(ic)) return true;
+			return HasAdminToken(name);
+		}
+
+		// Убирает dev/admin предметы из курируемых пулов. Сканер их уже
+		// отсекает, но запись могла остаться в конфиге или в старой сборке.
+		public static int PurgeDeveloperRewards()
+		{
+			int removed = 0;
+			for (int t = 1; t <= CaseCatalog.Count; t++)
+			{
+				var c = CaseCatalog.Get(t);
+				if (c == null) continue;
+
+				int before = c.Rewards.Count;
+				c.Rewards.RemoveAll(IsDeveloperReward);
+				if (c.Rewards.Count != before)
+				{
+					CaseCatalog.Recalc(c);
+					removed += before - c.Rewards.Count;
+				}
+
+				before = c.Extra.Count;
+				c.Extra.RemoveAll(IsDeveloperReward);
+				if (c.Extra.Count != before)
+				{
+					CaseCatalog.RecalcExtra(c);
+					removed += before - c.Extra.Count;
+				}
+			}
+			if (removed > 0)
+				Log.Out("[CasesMod][scan] удалено dev/admin наград: " + removed);
+			return removed;
+		}
+
+		private static bool IsDeveloperReward(RewardDef r)
+		{
+			return r != null && r.Kind == "item" && IsDeveloperItem(r.Name);
 		}
 
 		private static void Bump(Dictionary<string, int> d, string key)

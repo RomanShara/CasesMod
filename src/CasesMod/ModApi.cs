@@ -19,6 +19,9 @@ namespace CasesMod
 				UnityEngine.Object.DontDestroyOnLoad(host);
 				host.AddComponent<CaseOverlay>(); // Awake загружает CasesModConfig.xml
 
+				// Звук поднимаем после конфига: громкость и выключатель берутся из него.
+				CaseAudio.Init(ModPath);
+
 				if (!CaseConfig.Enabled)
 				{
 					Log.Out("[CasesMod] мод отключён в конфиге (enabled=false)");
@@ -32,6 +35,9 @@ namespace CasesMod
 				PatchOne(harmony, typeof(Patch_TokenUseInstant), "TokenUseInstant", true);
 				PatchOne(harmony, typeof(Patch_TokenUseHeld), "TokenUseHeld", true);
 				PatchOne(harmony, typeof(Patch_TokenUseEntry), "TokenUseEntry", true);
+				// 2.6: шансы жетонов и кейсов из CasesModConfig.xml. Без патча
+				// работает запасной профиль из loot.xml, но ползунки молчат.
+				PatchOne(harmony, typeof(Patch_LootChance), "LootChance", true);
 				// Блок боя необязателен: без него при открытом окне можно стрелять,
 				// мод при этом работает. vp_WeaponShooter: устаревший UFPS-класс,
 				// первый кандидат на исчезновение при обновлении игры.
@@ -87,6 +93,9 @@ namespace CasesMod
 			try
 			{
 				CaseConfig.ValidateItems();
+				CaseProgress.EnsureLoaded();
+				// Чистим курируемые пулы даже если сканер отключён в конфиге.
+				ModItemScanner.PurgeDeveloperRewards();
 				// EnsureScanned сам печатает сводку в конце. Отдельный Log.Out здесь
 				// давал вторую такую же строку через секунду (лог дедика 12.11.2026).
 				ModItemScanner.EnsureScanned();

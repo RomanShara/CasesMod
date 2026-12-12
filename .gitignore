@@ -3,9 +3,7 @@ nexus/
 tests/
 art/
 tools/
-docs/*
-!docs/screenshots/
-!docs/screenshots/*.png
+docs/
 
 # Private / personal files
 PROGRESS.md
@@ -27,21 +25,22 @@ __pycache__/
 # Embedded Python installation
 Python/
 
-# Installed mod copy (deployed separately)
-mod/
+# Installed mod copy is tracked as the release template (mod/Zzzzzzzzzzzzzz_CasesMod).
+# Build artifacts inside it are ignored by the *.dll rule below.
 
 # Archives
 *.zip
 *.7z
 *.rar
 
-# Images and screenshots (except docs/screenshots)
+# Images and screenshots (except docs/screenshots and mod resources)
 *.png
 *.jpg
 *.jpeg
 *.gif
 *.bmp
 !docs/screenshots/*.png
+!mod/**/*.png
 
 # Build artifacts
 bin/

@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -107,10 +107,22 @@ namespace CasesMod
 		// --- внешние точки входа ---
 		public static void OpenMenu()
 		{
-			if (Instance == null) return;
+			OpenMenu(0);
+		}
+
+		// Открыть браузер кейсов для конкретного тира (0: оставить текущий).
+		public static void OpenMenu(int tier)
+		{
 			if (!CaseConfig.Enabled) return;
-			Instance.open = true;
 			ModItemScanner.EnsureScanned();
+			int selected = tier;
+			if (Instance != null && tier >= 1 && tier <= CaseCatalog.Count) Instance.selectedTier = tier;
+			if (Instance != null) selected = Instance.selectedTier;
+			if (selected < 1) selected = 1;
+			// Нативное окно - основной путь; старый IMGUI-оверлей остаётся фолбэком.
+			if (CaseConfig.NativeUi && CaseUiNative.Open(selected)) return;
+			if (Instance == null) return;
+			Instance.open = true;
 			Instance.Center();
 		}
 
@@ -132,12 +144,84 @@ namespace CasesMod
 				string key = string.IsNullOrEmpty(err) ? "caseError" : err;
 				LogTokenRefund(tier, tokenPreConsumed, key);
 				PlayerAccess.Tooltip(PlayerAccess.Loc(key));
+				CaseAudio.StopAll();
 				return;
 			}
 			Instance.selectedTier = tier;
 			Instance.animT = 0f;
+			if (CaseConfig.FastOpen) Instance.animT = CaseConfig.AnimDuration;
+			CaseAudio.BeginSpin();
+			CaseAudio.Play(CaseAudio.Start, 0.9f);
+			if (CaseConfig.NativeUi && CaseUiNative.Open(tier)) return;
 			Instance.open = true;
 			Instance.Center();
+		}
+
+		// Быстрое открытие из кнопки окна: спин проходит обычный путь сервиса,
+		// только анимацию сразу доводим до конца. Награда не выбирается заново.
+		public static void RequestFastSpin(int tier)
+		{
+			if (Instance == null || !CaseConfig.Enabled) return;
+			RequestSpin(tier, false);
+			if (Instance == null || CaseOpeningService.State != OpenState.Rolling) return;
+			Instance.animT = CaseConfig.AnimDuration;
+			CaseOpeningService.ApplyPending();
+		}
+
+		// Пакетное открытие без ленты: каждая пара списывается и выдаётся
+		// отдельно, джекпоты и орда обрабатываются штатным ApplyPending.
+		// Пока только владелец мира: клиенту дедика нужен отдельный сетевой пакет.
+		public static void RequestBatch(int tier, int count)
+		{
+			if (Instance == null || !CaseConfig.Enabled) return;
+			if (!PlayerAccess.IsAuthority)
+			{
+				PlayerAccess.Tooltip(PlayerAccess.Loc("caseBatchHostOnly"));
+				return;
+			}
+			if (PlayerAccess.Player == null) return;
+			if (CaseOpeningService.IsBusy)
+			{
+				PlayerAccess.Tooltip(PlayerAccess.Loc("caseBusy"));
+				return;
+			}
+			var c = CaseCatalog.Get(tier);
+			if (c == null) return;
+			int n = Math.Min(Math.Max(1, count),
+				Math.Min(PlayerAccess.CountOf(c.Token), PlayerAccess.CountOf(c.CaseItem)));
+			if (n <= 0)
+			{
+				PlayerAccess.Tooltip(PlayerAccess.Loc("caseBatchNoPairs"));
+				return;
+			}
+			var lines = new List<string>();
+			int done = 0;
+			for (int i = 0; i < n; i++)
+			{
+				string err;
+				if (!CaseOpeningService.TryBegin(tier, out err, false))
+				{
+					lines.Add(string.IsNullOrEmpty(err) ? "error" : err);
+					break;
+				}
+				CaseOpeningService.ApplyPending();
+				if (CaseOpeningService.State == OpenState.Rolling)
+				{
+					lines.Add(PlayerAccess.Loc("casePlaceFailed"));
+					CaseOpeningService.Finish();
+					break;
+				}
+				string text = CaseOpeningService.IsZombie
+					? PlayerAccess.Loc("caseZombieJackpot")
+					: (CaseOpeningService.Reward != null ? CaseOpeningService.Describe(CaseOpeningService.Reward) : "-");
+				lines.Add(text);
+				CaseOpeningService.Finish();
+				done++;
+			}
+			string summary = string.Format(PlayerAccess.Loc("caseBatchDone"), done, string.Join("; ", lines.ToArray()));
+			// Итог пачки показывается в окне (XUiC_CaseWindow + CaseUiData.BatchLines),
+			// в чат/тултип он больше не уходит.
+			Log.Out("[CasesMod][batch] тир " + tier + " x" + done + ": " + string.Join("; ", lines.ToArray()));
 		}
 
 		private static void LogTokenRefund(int tier, bool tokenPreConsumed, string reason)
@@ -158,7 +242,27 @@ namespace CasesMod
 
 		public static bool IsOpen() { return Instance != null && Instance.open; }
 
+		// Для нативного окна: фаза анимации и выбранный тир нужны снаружи.
+		public static float AnimT { get { return Instance != null ? Instance.animT : 0f; } }
+		public static int SelectedTier { get { return Instance != null ? Instance.selectedTier : 1; } }
+
+		// Пропуск только визуальной части: награда уже зафиксирована,
+		// серверные события выполнятся в обычном ApplyPending.
+		public static void SkipAnimation()
+		{
+			if (Instance == null || !CaseConfig.AllowSkip) return;
+			if (CaseOpeningService.State != OpenState.Rolling) return;
+			Instance.animT = CaseConfig.AnimDuration;
+		}
+
 		// Окно глушит бой только пока идёт анимация рулетки.
+		// Видна ли лента прямо сейчас: нативное окно или старый IMGUI-оверлей.
+		private static bool ReelVisible()
+		{
+			if (CaseConfig.NativeUi) return CaseUiNative.IsOpenNow();
+			return Instance != null && Instance.open;
+		}
+
 		public static bool BlocksCombat()
 		{
 			return Instance != null && Instance.open
@@ -171,23 +275,25 @@ namespace CasesMod
 			// Закрытие окна НЕ отменяет операцию: результат применится по таймеру
 			// (Update) или при выгрузке мода (OnDestroy).
 			Instance.open = false;
+			CaseAudio.StopAll();
 			// Возвращаем захват курсора игре: пока окно открыто, курсор наш.
 			try { Cursor.visible = false; } catch { }
 		}
 
-		public static void PlayWinSound()
-		{
-			try
-			{
-				var p = PlayerAccess.Player;
-				if (p == null) return;
-				Audio.Manager.PlayInsidePlayerHead("levelupplayer", p.entityId);
-			}
-			catch (Exception ex) { Log.Out("[CasesMod][ui] звук: " + ex.Message); }
-		}
-
 		public void Update()
 		{
+			// Мира нет (главное меню, выгрузка): звук не должен тянуться за пределы мира.
+			if (GameManager.Instance == null || GameManager.Instance.World == null)
+			{
+				CaseAudio.StopAll();
+				return;
+			}
+			// Окно могли закрыть штатным Esc: сбрасываем Completed, чтобы состояние
+			// не переехало в следующий спин.
+			CaseUiNative.Tick();
+			// 2.5: уборка пустых наградных контейнеров идёт всегда, даже когда
+			// рулетка уже остановилась и ранний return ниже её не достигнет.
+			LootRewardService.Tick();
 			// Esc закрывает окно на любом экране, награда не теряется.
 			if (open && Input.GetKeyDown(KeyCode.Escape))
 				CloseSafe();
@@ -195,12 +301,21 @@ namespace CasesMod
 			// награда не может потеряться из-за закрытия GUI.
 			if (CaseOpeningService.State != OpenState.Rolling) return;
 			animT += Time.deltaTime;
+			// Щелчок на каждой новой ячейке под указателем, замедляется вместе с лентой.
+			// Окно закрыли посреди прокрута: лента не видна, щелчки прекращаются.
+			if (ReelVisible()) CaseAudio.FollowReel(CaseUiNative.ReelPos());
 			if (animT >= CaseConfig.AnimDuration)
+			{
+				CaseAudio.PlayReelStop();
 				CaseOpeningService.ApplyPending();
+			}
 		}
 
 		public void OnDestroy()
 		{
+			CaseProgress.Save();
+			CaseAudio.Dispose();
+			LootRewardService.Clear();
 			try { CaseOpeningService.ApplyPending(); }
 			catch (Exception ex) { Log.Out("[CasesMod][ui] OnDestroy apply: " + ex.Message); }
 			CaseAssets.DisposeOwn();
@@ -369,6 +484,9 @@ namespace CasesMod
 
 		public void OnGUI()
 		{
+			// Нативное окно рисует всё само. IMGUI остаётся только фолбэком,
+			// если XUi не открылся: две отрисовки давали две наложенные ленты.
+			if (CaseConfig.NativeUi && CaseUiNative.IsOpenNow()) return;
 			if (!open) return;
 			// Окно могут открыть из тулбелта при захваченном курсоре: без этого
 			// по окну нельзя кликнуть. Пока окно открыто, курсор наш.

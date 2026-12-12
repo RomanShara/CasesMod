@@ -1,0 +1,38 @@
+<configs>
+	<append xpath="/recipes">
+		<recipe name="caseTokenCommon" count="1" craft_area="workbench" tags="perkAdvancedEngineering">
+			<ingredient name="resourceForgedIron" count="50"/>
+			<ingredient name="resourceDuctTape" count="10"/>
+		</recipe>
+		<recipe name="caseTokenUncommon" count="1" craft_area="workbench" tags="perkAdvancedEngineering">
+			<ingredient name="caseTokenCommon" count="3"/>
+			<ingredient name="resourceForgedSteel" count="25"/>
+		</recipe>
+		<recipe name="caseTokenRare" count="1" craft_area="workbench" tags="perkAdvancedEngineering">
+			<ingredient name="caseTokenUncommon" count="3"/>
+			<ingredient name="resourceElectricParts" count="15"/>
+			<ingredient name="resourceMechanicalParts" count="20"/>
+		</recipe>
+		<recipe name="caseTokenLegendary" count="1" craft_area="workbench" tags="perkAdvancedEngineering">
+			<ingredient name="caseTokenRare" count="3"/>
+			<ingredient name="resourceRawDiamond" count="8"/>
+		</recipe>
+
+		<recipe name="caseCommon" count="1" craft_area="workbench" tags="perkAdvancedEngineering">
+			<ingredient name="resourceWood" count="25"/>
+			<ingredient name="resourceScrapIron" count="10"/>
+		</recipe>
+		<recipe name="caseUncommon" count="1" craft_area="workbench" tags="perkAdvancedEngineering">
+			<ingredient name="resourceForgedIron" count="40"/>
+			<ingredient name="resourceMechanicalParts" count="15"/>
+		</recipe>
+		<recipe name="caseRare" count="1" craft_area="workbench" tags="perkAdvancedEngineering">
+			<ingredient name="resourceForgedSteel" count="60"/>
+			<ingredient name="resourceElectricParts" count="20"/>
+		</recipe>
+		<recipe name="caseLegendary" count="1" craft_area="workbench" tags="perkAdvancedEngineering">
+			<ingredient name="resourceForgedSteel" count="80"/>
+			<ingredient name="resourceRawDiamond" count="10"/>
+		</recipe>
+	</append>
+</configs>

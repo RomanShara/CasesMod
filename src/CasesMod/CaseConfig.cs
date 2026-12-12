@@ -12,10 +12,17 @@ namespace CasesMod
 		public const string FileName = "CasesModConfig.xml";
 
 		public static bool Enabled = true;
+		// Нативное окно XUi (Config/XUi_InGame). false: старый IMGUI-оверлей.
+		public static bool NativeUi = true;
 		public static bool Debug;
 		public static float AnimDuration = 4.5f;
 		public static int StripCells = 31;
 		public static int StopIndex = 20;
+		// 3.0: быстрый показ результата и ручной пропуск анимации.
+		public static bool AllowSkip = true;
+		public static bool FastOpen = false;
+		// Ротация контрактов: каждые N часов (1..24), а не при запуске мира.
+		public static int ContractRotationHours = 1;
 
 		// зомби-джекпот
 		public static float ZombieDistMin = 8f;
@@ -31,6 +38,67 @@ namespace CasesMod
 
 		// Magnitude Stats
 		public static bool MagnitudeEnabled = true;
+
+		// Звук рулетки: клипы из папки мода, громкость общая на все события.
+		public static bool SoundEnabled = true;
+		public static float SoundVolume = 0.8f;
+
+		// 3.0: серверный прогресс, история, коллекция и мягкая pity.
+		public static bool ProgressEnabled = true;
+		public static int HistoryLimit = 20;
+		public static bool PityEnabled = false;
+		public static int PityThreshold = 10;
+		public static float PityStep = 0.15f;
+		public static float PityMaxMult = 4f;
+		public static int PityRareWeightMax = 5;
+
+		// 3.0: объявления в чат. На сервере их отправляет только владелец мира.
+		public static bool AnnounceEnabled = true;
+		public static bool AnnounceEpic = true;
+		public static bool AnnounceLegendary = false;
+		public static bool AnnounceDemolisher = true;
+		public static bool AnnounceHorde = true;
+		public static bool AnnounceZombie = false;
+
+		// 3.0: обмен жетонов и кейсов. Коэффициенты не зашиты в код команд.
+		public static int ExchangeTokensPerCase = 3;
+		public static int ExchangeCasesPerUpgrade = 3;
+
+		// 2.6: шансы жетонов и кейсов в мировом луте, доли от 0 до 1.
+		// Значения по умолчанию повторяют Config/loot.xml: если патч не поднялся,
+		// игрок всё равно получает сбалансированный профиль, а не старый поток.
+		public static readonly Dictionary<string, float> LootChances =
+			new Dictionary<string, float>(StringComparer.OrdinalIgnoreCase);
+		// Рабочая копия лежит в папке сохранения: она переживает обновление мода.
+		// Файл в Config мода служит только начальными значениями.
+		public static string WorldLootPath = "";
+		private static readonly string[][] WorldLootAttrs =
+		{
+			new[] { "tokenCommon", "caseTokenCommon" },
+			new[] { "tokenUncommon", "caseTokenUncommon" },
+			new[] { "caseCommon", "caseCommon" },
+			new[] { "caseUncommon", "caseUncommon" },
+			new[] { "tokenRare", "caseTokenRare" },
+			new[] { "caseRare", "caseRare" },
+			new[] { "tokenLegendary", "caseTokenLegendary" },
+			new[] { "caseLegendary", "caseLegendary" },
+			new[] { "tokenEpic", "caseTokenEpic" },
+			new[] { "caseEpic", "caseEpic" },
+		};
+		private static readonly Dictionary<string, float> DefaultLootChances =
+			new Dictionary<string, float>(StringComparer.OrdinalIgnoreCase)
+		{
+			{ "caseTokenCommon", 0.08f },
+			{ "caseTokenUncommon", 0.0525f },
+			{ "caseCommon", 0.0425f },
+			{ "caseUncommon", 0.025f },
+			{ "caseTokenRare", 0.11f },
+			{ "caseRare", 0.05f },
+			{ "caseTokenLegendary", 0.05f },
+			{ "caseLegendary", 0.02f },
+			{ "caseTokenEpic", 0.18f },
+			{ "caseEpic", 0.08f },
+		};
 
 		// сканер модовых предметов
 		public static bool ScannerEnabled = true;
@@ -117,6 +185,7 @@ namespace CasesMod
 		public static void Load(string dir)
 		{
 			Problems.Clear();
+			CaseContracts.ResetDefaults();
 			if (string.IsNullOrEmpty(dir)) { Problems.Add("каталог мода не определён: взяты значения по умолчанию"); return; }
 			string path = System.IO.Path.Combine(dir, FileName);
 			if (!System.IO.File.Exists(path))
@@ -140,10 +209,14 @@ namespace CasesMod
 				if (g != null)
 				{
 					Enabled = Bool(g, "enabled", Enabled);
+					NativeUi = Bool(g, "native", NativeUi);
 					Debug = Bool(g, "debug", Debug);
 					AnimDuration = Float(g, "animDuration", AnimDuration, 1f, 30f);
 					StripCells = Int(g, "stripCells", StripCells, 9, 101);
 					StopIndex = Int(g, "stopIndex", StopIndex, 1, 100);
+					AllowSkip = Bool(g, "allowSkip", AllowSkip);
+					FastOpen = Bool(g, "fastOpen", FastOpen);
+					ContractRotationHours = Int(g, "contractRotationHours", ContractRotationHours, 1, 24);
 					if (StopIndex >= StripCells) { Problems.Add("stopIndex >= stripCells: уменьшен"); StopIndex = StripCells - 1; }
 				}
 
@@ -160,6 +233,50 @@ namespace CasesMod
 
 				var m = Child(root, "Magnitude");
 				if (m != null) MagnitudeEnabled = Bool(m, "enabled", MagnitudeEnabled);
+
+				var snd = Child(root, "Sound");
+				if (snd != null)
+				{
+					SoundEnabled = Bool(snd, "enabled", SoundEnabled);
+					SoundVolume = Float(snd, "volume", SoundVolume, 0f, 1f);
+				}
+
+				var pr = Child(root, "Progress");
+				if (pr != null)
+				{
+					ProgressEnabled = Bool(pr, "enabled", ProgressEnabled);
+					HistoryLimit = Int(pr, "historyLimit", HistoryLimit, 5, 100);
+				}
+
+				var pity = Child(root, "Pity");
+				if (pity != null)
+				{
+					PityEnabled = Bool(pity, "enabled", PityEnabled);
+					PityThreshold = Int(pity, "threshold", PityThreshold, 1, 1000);
+					PityStep = Float(pity, "step", PityStep, 0.01f, 5f);
+					PityMaxMult = Float(pity, "maxMult", PityMaxMult, 1f, 100f);
+					PityRareWeightMax = Int(pity, "rareWeightMax", PityRareWeightMax, 1, 1000);
+				}
+
+				var an = Child(root, "Announcements");
+				if (an != null)
+				{
+					AnnounceEnabled = Bool(an, "enabled", AnnounceEnabled);
+					AnnounceEpic = Bool(an, "epic", AnnounceEpic);
+					AnnounceLegendary = Bool(an, "legendary", AnnounceLegendary);
+					AnnounceDemolisher = Bool(an, "demolisher", AnnounceDemolisher);
+					AnnounceHorde = Bool(an, "horde", AnnounceHorde);
+					AnnounceZombie = Bool(an, "zombie", AnnounceZombie);
+				}
+
+				var ex = Child(root, "Exchange");
+				if (ex != null)
+				{
+					ExchangeTokensPerCase = Int(ex, "tokensPerCase", ExchangeTokensPerCase, 1, 99);
+					ExchangeCasesPerUpgrade = Int(ex, "casesPerUpgrade", ExchangeCasesPerUpgrade, 1, 99);
+				}
+
+				LoadWorldLoot(dir);
 
 				var s = Child(root, "Scanner");
 				if (s != null)
@@ -266,6 +383,8 @@ namespace CasesMod
 				var cs = Child(root, "Cases");
 				if (cs != null) LoadCases(cs);
 
+				CaseContracts.Load(Child(root, "Contracts"));
+
 				Validate();
 			}
 			catch (Exception ex)
@@ -307,14 +426,42 @@ namespace CasesMod
 						Category = Attr(rn, "category", ""),
 					};
 					if (string.IsNullOrEmpty(rd.Category)) rd.Category = CaseCatalog.CategoryOf(rd.Name, kind);
-					if (kind != "item" && kind != "skillpoints" && kind != "buff" && kind != "horde")
-					{ Problems.Add("тир " + tier + ": неизвестный kind '" + kind + "': пропущен"); continue; }
-					if (kind == "item" && string.IsNullOrEmpty(rd.Name))
-					{ Problems.Add("тир " + tier + ": Reward item без name: пропущен"); continue; }
-					rewards.Add(rd);
-				}
-				if (rewards.Count > 0) { c.Rewards.Clear(); c.Rewards.AddRange(rewards); }
+				if (kind != "item" && kind != "skillpoints" && kind != "buff" && kind != "horde" &&
+					kind != "container" && kind != "book" && kind != "airdrop" && kind != "demolisher")
+				{ Problems.Add("тир " + tier + ": неизвестный kind '" + kind + "': пропущен"); continue; }
+				if (kind == "item" && string.IsNullOrEmpty(rd.Name))
+				{ Problems.Add("тир " + tier + ": Reward item без name: пропущен"); continue; }
+				rewards.Add(rd);
 			}
+			if (rewards.Count > 0) { c.Rewards.Clear(); c.Rewards.AddRange(rewards); }
+
+			// 2.5: отдельный бросок. Отсутствие секции значит «оставить значения
+			// по умолчанию», presence с пустым списком честно выключает бонус.
+			foreach (XmlNode en in n.ChildNodes)
+			{
+				if (en.NodeType != XmlNodeType.Element || en.Name != "Extra") continue;
+				c.ExtraChance = Int(en, "chance", c.ExtraChance, 0, 100);
+				var extra = new List<RewardDef>();
+				foreach (XmlNode rn in en.ChildNodes)
+				{
+					if (rn.NodeType != XmlNodeType.Element || rn.Name != "Reward") continue;
+					string kind = Attr(rn, "kind", "container").ToLowerInvariant();
+					if (kind != "container" && kind != "book" && kind != "airdrop")
+					{ Problems.Add("тир " + tier + ": Extra kind '" + kind + "': пропущен"); continue; }
+					var rd = new RewardDef
+					{
+						Kind = kind,
+						Name = Attr(rn, "name", ""),
+						Weight = AttrInt(rn, "weight", 1),
+						Category = RewardCategory.Loot,
+					};
+					extra.Add(rd);
+				}
+				c.Extra.Clear();
+				c.Extra.AddRange(extra);
+				CaseCatalog.RecalcExtra(c);
+			}
+		}
 		}
 
 		private static void Validate()
@@ -419,6 +566,133 @@ namespace CasesMod
 		}
 		private static string Str(XmlNode n, string name, string def) { return Attr(n, name, def); }
 		private static bool Bool(XmlNode n, string name, bool def) { return AttrBool(n, name, def); }
+
+		// 2.6: единый источник шансов. Файл в папке сохранения переживает обновление
+		// мода, а Gears только меняет те же числа через свой интерфейс.
+		private static void LoadWorldLoot(string dir)
+		{
+			LootChances.Clear();
+			foreach (var kv in DefaultLootChances) LootChances[kv.Key] = kv.Value;
+
+			string defaultPath = System.IO.Path.Combine(dir, "Config", "WorldLootConfig.xml");
+			string live = defaultPath;
+			try
+			{
+				string save = GameIO.GetSaveGameDir();
+				if (!string.IsNullOrEmpty(save))
+					live = System.IO.Path.Combine(save, "CasesMod", "WorldLootConfig.xml");
+			}
+			catch (Exception ex)
+			{
+				Problems.Add("папка сохранения недоступна (" + ex.GetType().Name + "): взято Config/WorldLootConfig.xml");
+			}
+			WorldLootPath = live;
+
+			string src = System.IO.File.Exists(live) ? live : defaultPath;
+			ReadWorldLoot(src);
+			if (src != defaultPath || !System.IO.File.Exists(live)) return;
+			try
+			{
+				string folder = System.IO.Path.GetDirectoryName(live);
+				if (!string.IsNullOrEmpty(folder)) System.IO.Directory.CreateDirectory(folder);
+				System.IO.File.Copy(src, live, false);
+			}
+			catch (Exception ex)
+			{
+				Problems.Add("не удалось скопировать WorldLootConfig.xml в сохранение: " + ex.GetType().Name);
+			}
+		}
+
+		private static bool ReadWorldLoot(string path)
+		{
+			if (string.IsNullOrEmpty(path) || !System.IO.File.Exists(path)) return false;
+			try
+			{
+				var doc = new XmlDocument();
+				doc.Load(path);
+				var root = doc.DocumentElement;
+				if (root == null || root.Name != "WorldLoot")
+				{
+					Problems.Add("WorldLootConfig: корневой элемент должен быть WorldLoot");
+					return false;
+				}
+				for (int i = 0; i < WorldLootAttrs.Length; i++)
+					SetLootChance(root, WorldLootAttrs[i][0], WorldLootAttrs[i][1]);
+				return true;
+			}
+			catch (Exception ex)
+			{
+				Problems.Add("WorldLootConfig: " + ex.Message);
+				return false;
+			}
+		}
+
+		// Безопасная перезагрузка только шансов лута. Пулы кейсов и сканер
+		// требуют перезапуска мира, поэтому команда честно об этом пишет.
+		public static void ReloadWorldLoot()
+		{
+			Problems.Clear();
+			string dir = "";
+			try { dir = System.IO.Path.GetDirectoryName(LoadedFrom); } catch { }
+			if (string.IsNullOrEmpty(dir)) { Problems.Add("путь мода неизвестен: перезагрузка шансов не выполнена"); return; }
+			LoadWorldLoot(dir);
+			Log.Out("[CasesMod][config] шансы лута перезагружены: " + WorldLootPath +
+				", замечаний: " + Problems.Count);
+		}
+
+		// Gears меняет те же числа, что лежат в WorldLootConfig.xml. Запись идёт
+		// только на стороне владельца мира, от клиента сервер значения не берёт.
+		public static void SaveWorldLoot(Dictionary<string, float> values)
+		{
+			if (values == null || string.IsNullOrEmpty(WorldLootPath)) return;
+			try
+			{
+				var doc = new XmlDocument();
+				doc.AppendChild(doc.CreateXmlDeclaration("1.0", "UTF-8", null));
+				var root = doc.CreateElement("WorldLoot");
+				doc.AppendChild(root);
+				for (int i = 0; i < WorldLootAttrs.Length; i++)
+				{
+					string item = WorldLootAttrs[i][1];
+					float v;
+					if (!values.TryGetValue(item, out v)) continue;
+					if (v < 0f) v = 0f;
+					if (v > 1f) v = 1f;
+					root.SetAttribute(WorldLootAttrs[i][0],
+						(v * 100f).ToString("0.####", CultureInfo.InvariantCulture));
+					LootChances[item] = v;
+				}
+				string folder = System.IO.Path.GetDirectoryName(WorldLootPath);
+				if (!string.IsNullOrEmpty(folder)) System.IO.Directory.CreateDirectory(folder);
+				doc.Save(WorldLootPath);
+			}
+			catch (Exception ex)
+			{
+				Problems.Add("не удалось записать WorldLootConfig.xml: " + ex.Message);
+			}
+		}
+
+		// Проценты в конфиге понятнее долей: 8 это 8%, не 800%.
+		private static void SetLootChance(XmlNode n, string attr, string item)
+		{
+			var a = n.Attributes[attr];
+			if (a == null) return;
+			float v;
+			if (!float.TryParse(a.Value.Replace(',', '.'), NumberStyles.Float,
+				CultureInfo.InvariantCulture, out v))
+			{
+				Problems.Add("WorldLoot " + attr + "=" + a.Value + " не число: взято " +
+					(LootChances[item] * 100f).ToString("0.##", CultureInfo.InvariantCulture) + "%");
+				return;
+			}
+			if (v < 0f || v > 100f)
+			{
+				Problems.Add("WorldLoot " + attr + "=" + a.Value + " вне 0..100: взято " +
+					(LootChances[item] * 100f).ToString("0.##", CultureInfo.InvariantCulture) + "%");
+				return;
+			}
+			LootChances[item] = v / 100f;
+		}
 		private static int Int(XmlNode n, string name, int def, int lo, int hi)
 		{
 			int v = AttrInt(n, name, def);

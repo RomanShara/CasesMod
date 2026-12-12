@@ -53,22 +53,69 @@ namespace CasesMod
 			return t;
 		}
 
+		// Джекпот-события: их шанс считается отдельно от предметов (см. RollEffective).
+		public static bool IsJackpot(RewardDef r)
+		{
+			return r != null && (r.Kind == "horde" || r.Kind == "demolisher");
+		}
+
 		// Выбор из эффективного пула (курируемый + модовый).
+		// Джекпот (орда/демилишеры) бросается ДО предметов и по весу только
+		// курируемого пула: иначе модовые предметы (до 120 записей по весу 8)
+		// размывают его до долей процента, и событие практически исчезает.
 		public static RewardDef RollEffective(CaseDef c, System.Random rng)
 		{
-			var pool = EffectivePool(c);
-			if (pool.Count == 0) return null;
+			if (c == null) return null;
+			int curated = 0, jackpotWeight = 0;
+			for (int i = 0; i < c.Rewards.Count; i++)
+			{
+				var r = c.Rewards[i];
+				if (r == null || r.Weight <= 0) continue;
+				curated += r.Weight;
+				if (IsJackpot(r)) jackpotWeight += r.Weight;
+			}
+			if (jackpotWeight > 0 && curated > 0 && rng.Next(curated) < jackpotWeight)
+			{
+				int rj = rng.Next(jackpotWeight), accj = 0;
+				for (int i = 0; i < c.Rewards.Count; i++)
+				{
+					var r = c.Rewards[i];
+					if (!IsJackpot(r) || r.Weight <= 0) continue;
+					accj += r.Weight;
+					if (rj < accj) return r;
+				}
+			}
+
+			var pool = new List<RewardDef>();
+			for (int i = 0; i < c.Rewards.Count; i++)
+				if (c.Rewards[i] != null && !IsJackpot(c.Rewards[i])) pool.Add(c.Rewards[i]);
+			var scanned = ModItemScanner.ForCase(c.Tier);
+			if (scanned != null)
+				for (int i = 0; i < scanned.Count; i++)
+					if (scanned[i] != null && !IsJackpot(scanned[i])) pool.Add(scanned[i]);
+			if (pool.Count == 0) return c.Rewards.Count > 0 ? c.Rewards[0] : null;
+
 			int total = 0;
-			foreach (var r in pool) total += r.Weight;
+			foreach (var r in pool) total += WeightOf(c, r);
 			if (total <= 0) return pool[0];
 			int roll = rng.Next(total);
 			int acc = 0;
 			foreach (var r in pool)
 			{
-				acc += r.Weight;
+				acc += WeightOf(c, r);
 				if (roll < acc) return r;
 			}
 			return pool[pool.Count - 1];
+		}
+
+		// Вес с учётом мягкой pity. Обычные предметы не меняются,
+		// редкие получают множитель после серии неудач.
+		private static int WeightOf(CaseDef c, RewardDef r)
+		{
+			if (r == null || r.Weight <= 0) return 0;
+			float mult = CaseProgress.PityMultiplier(c.Tier, r);
+			if (mult <= 1f) return r.Weight;
+			return Math.Max(1, (int)Math.Round(r.Weight * mult));
 		}
 	}
 }

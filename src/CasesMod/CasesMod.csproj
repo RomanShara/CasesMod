@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <AssemblyName>CasesMod</AssemblyName>
-    <Version>1.4.0</Version>
+    <Version>3.0</Version>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
     <TargetFramework>net48</TargetFramework>
     <LangVersion>12.0</LangVersion>
@@ -19,6 +19,12 @@
     <Reference Include="0Harmony">
       <HintPath>$(SevenDaysToDieDir)\Mods\0_TFP_Harmony\0Harmony.dll</HintPath>
       <Private>false</Private>
+    </Reference>
+    <!-- Необязательная интеграция. GearsAPI 3.0.0 копируется в мод, чтобы
+         мод грузился и без Gears. Версия DLL должна совпадать с установленным Gears. -->
+    <Reference Include="GearsAPI">
+      <HintPath>ModFiles\GearsAPI.dll</HintPath>
+      <Private>true</Private>
     </Reference>
     <Reference Include="UnityEngine.CoreModule">
       <HintPath>$(SevenDaysToDieDir)\7DaysToDie_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
@@ -38,6 +44,10 @@
     </Reference>
     <Reference Include="UnityEngine.ImageConversionModule">
       <HintPath>$(SevenDaysToDieDir)\7DaysToDie_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>$(SevenDaysToDieDir)\7DaysToDie_Data\Managed\UnityEngine.AudioModule.dll</HintPath>
       <Private>false</Private>
     </Reference>
     <Reference Include="NGUI">

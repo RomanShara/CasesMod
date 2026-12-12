@@ -14,6 +14,7 @@ namespace CasesMod
 		public static int Tier;
 		public static CaseDef Case;
 		public static RewardDef Reward;         // null при зомби-джекпоте
+		public static string BookItem;          // 2.5: конкретная книга, выбранная на спине
 		public static bool IsZombie;
 		public static int StopIndex;
 
@@ -25,6 +26,7 @@ namespace CasesMod
 		public static string[] BoostLines = new string[0];
 		public static string DeliveryWhereKey = "";
 		public static int ZombieSpawned = -1;
+		public static int DemolisherSpawned = -1;   // сколько подрывников реально встало
 		public static bool HordeTriggered;    // награда kind="horde" (EPIC): запущена ли орда
 		public static int DeliveredCount;
 		public static int DeliveredQuality;   // фактическое качество выданного экземпляра (0: нет качества)
@@ -98,10 +100,12 @@ namespace CasesMod
 					return false;
 				}
 
+				CaseProgress.RecordSpinStart(c, PlayerAccess.Player);
 				Case = c;
 				Tier = tier;
 				State = OpenState.Rolling;
 				applied = false;
+				BookItem = null;
 				ZombieSpawned = -1;
 				HordeTriggered = false;
 				DeliveredOk = false;
@@ -146,36 +150,117 @@ namespace CasesMod
 			var c = Case;
 			IsZombie = c.ZombieChance > 0 && rng.Next(100) < c.ZombieChance;
 			Reward = IsZombie ? null : RewardPool.RollEffective(c, rng);
+			// 2.5: сундук POI, сейф, книга или AirDrop ЗАМЕНЯЮТ обычную награду.
+			// Раньше это был отдельный бросок поверх выигрыша, и за выигранное
+			// оружие дополнительно прилетал ящик. Теперь на ленте ровно один приз.
+			// Шансы самих кейсов не тронуты: внутри ветки без бонуса раздача
+			// та же, что и была.
+			bool jackpot = IsZombie || (Reward != null && (Reward.Kind == "horde" || Reward.Kind == "demolisher"));
+			if (!jackpot && c.ExtraChance > 0 && c.Extra.Count > 0 && rng.Next(100) < c.ExtraChance)
+			{
+				var ex = RollWeighted(c.Extra);
+				if (ex != null) Reward = ex;
+			}
+			// Книгу выбираем здесь же: иконка, подпись и выдача должны говорить
+			// об одном и том же предмете, иначе на плашке была бы одна книга,
+			// а в рюкзак падала другая.
+			BookItem = null;
+			if (Reward != null && Reward.Kind == "book")
+			{
+				int bt;
+				if (!int.TryParse(Reward.Name, out bt) || bt < 1) bt = Tier;
+				BookItem = LootRewardService.PickBook(bt);
+			}
 			StopIndex = Mathf.Clamp(CaseConfig.StopIndex, 1, Mathf.Max(1, CaseConfig.StripCells - 2));
 
 			Strip.Clear(); StripKinds.Clear(); StripItems.Clear();
 			var pool = RewardPool.EffectivePool(c);
+			bool showBonus = !jackpot && c.Extra.Count > 0;
 			for (int i = 0; i < CaseConfig.StripCells; i++)
 			{
 				if (i == StopIndex)
 				{
 					if (IsZombie) { Strip.Add(null); StripKinds.Add("zombie"); StripItems.Add(null); }
-					else { Strip.Add(Reward); StripKinds.Add(KindOf(Reward)); StripItems.Add(Reward != null && Reward.Kind == "item" ? Reward.Name : null); }
+					else
+					{
+						Strip.Add(Reward);
+						StripKinds.Add(KindOf(Reward));
+						StripItems.Add(StripItemOf(Reward, true));
+					}
 				}
 				else
 				{
-					// Ячейки-заполнители: взвешенно по весам пула, как и сам
-					// ролл (RollEffective): равномерный выбор врал о шансах.
-					var rr = pool.Count > 0 ? RollWeighted(pool) : null;
+					// Заполнители из бонусного пула только там, где бонус возможен.
+					RewardDef rr;
+					if (showBonus && i % 5 == 2) rr = RollWeighted(c.Extra);
+					else rr = pool.Count > 0 ? RollWeighted(pool) : null;
 					Strip.Add(rr);
 					StripKinds.Add(KindOf(rr));
-					StripItems.Add(rr != null && rr.Kind == "item" ? rr.Name : null);
+					StripItems.Add(StripItemOf(rr, false));
 				}
 			}
-			Log.Out("[CasesMod][open] тир " + Tier + (IsZombie ? " -> ZOMBIE JACKPOT" : " -> " + (Reward != null ? Describe(Reward) : "нет награды")));
+			Log.Out("[CasesMod][open] тир " + Tier +
+				(IsZombie ? " -> ZOMBIE JACKPOT" : " -> " + (Reward != null ? Describe(Reward) : "нет награды")));
+		}
+
+		// Приз выдан миром (сундук, сейф, AirDrop) или книгой, а не предметом в рюкзак.
+		public static bool IsWorldReward(RewardDef r)
+		{
+			return r != null && (r.Kind == "container" || r.Kind == "airdrop" || r.Kind == "book");
+		}
+
+		public static bool IsSafeBlock(RewardDef r)
+		{
+			return r != null && r.Kind == "container" && r.Name != null &&
+				r.Name.IndexOf("Safe", StringComparison.OrdinalIgnoreCase) >= 0;
+		}
+
+		// Что положить в StripItems: имя предмета для вещи или книги, для
+		// контейнера null. Иконку контейнера подбирает окно: только там есть
+		// доступ к атласу игры и можно проверить, что спрайт существует.
+		// Для книги имя берётся конкретное: у выигранной это BookItem, у ячеек
+		// заполнителей своя книга того же тира. Раньше заполнитель получал null,
+		// и в ленте вместо иконки была одна надпись book.
+		public static string StripItemOf(RewardDef r, bool prize)
+		{
+			if (r == null) return null;
+			if (r.Kind == "item") return r.Name;
+			if (r.Kind == "book")
+			{
+				if (prize && !string.IsNullOrEmpty(BookItem)) return BookItem;
+				int t;
+				if (!int.TryParse(r.Name, out t) || t < 1) t = Tier;
+				string book = LootRewardService.PickBook(t);
+				return string.IsNullOrEmpty(book) ? null : book;
+			}
+			return null;
+		}
+
+		// Подпись приза на плашке результата.
+		public static string WorldName(RewardDef r)
+		{
+			if (r == null) return "";
+			if (r.Kind == "airdrop") return PlayerAccess.Loc("caseLootAirDrop");
+			if (r.Kind == "container")
+			{
+				bool safe = r.Name != null && r.Name.IndexOf("Safe", StringComparison.OrdinalIgnoreCase) >= 0;
+				return PlayerAccess.Loc(safe ? "caseLootSafe" : "caseLootChest");
+			}
+			if (r.Kind == "book")
+				return string.IsNullOrEmpty(BookItem) ? PlayerAccess.Loc("caseLootBook") : PlayerAccess.ItemName(BookItem);
+			return "";
 		}
 
 		// Человекочитаемое описание награды для лога. У kind="horde" и
 		// kind="skillpoints" имени нет, поэтому печатать «horde: x1» бессмысленно.
 		public static string Describe(RewardDef r)
 		{
+			if (r != null && r.Kind == "demolisher") return "demolisher x" + r.Count;
 			if (r == null) return "нет награды";
 			if (r.Kind == "horde") return "horde (бродячая орда)";
+			if (r.Kind == "container") return "container:" + r.Name;
+			if (r.Kind == "book") return "book:T" + r.Name;
+			if (r.Kind == "airdrop") return "airdrop " + r.Name;
 			if (r.Kind == "skillpoints") return "skillpoints x" + r.Count;
 			if (r.Kind == "buff") return "buff:" + r.Name;
 			return r.Kind + ":" + r.Name + " x" + r.Count;
@@ -187,6 +272,9 @@ namespace CasesMod
 			if (r.Kind == "skillpoints") return "sp";
 			if (r.Kind == "buff") return "buff";
 			if (r.Kind == "horde") return "horde";
+			if (r.Kind == "book") return "book";
+			if (r.Kind == "airdrop") return "airdrop";
+			if (r.Kind == "container") return IsSafeBlock(r) ? "safe" : "crate";
 			return r.Category;
 		}
 
@@ -203,6 +291,59 @@ namespace CasesMod
 				if (roll < acc) return r;
 			}
 			return pool[pool.Count - 1];
+		}
+
+		// 2.5: приз, который выдаётся миром. Контейнеры и AirDrop ставит владелец
+		// мира, книги выдаются локально: инвентарь у игрока свой даже на сервере.
+		// Возвращает true, если приз действительно выдан (или заявка ушла серверу).
+		private static bool ApplyWorldReward(RewardDef r, List<string> lines)
+		{
+			if (r == null || Case == null) return false;
+			bool ok = false;
+			try
+			{
+				if (r.Kind == "container" || r.Kind == "airdrop")
+				{
+					bool airdrop = r.Kind == "airdrop";
+					string text = WorldName(r);
+					if (PlayerAccess.IsAuthority)
+						ok = airdrop ? LootRewardService.SpawnAirDrop() : LootRewardService.SpawnContainer(r.Name);
+					else
+						ok = NetBridge.RequestExtra(Tier, Case.Extra.IndexOf(r));
+					if (!ok) text += " (" + PlayerAccess.Loc("casePlaceFailed") + ")";
+					else text += ": " + PlayerAccess.Loc("casePlaceNear");
+					lines.Add(text);
+				}
+				else if (r.Kind == "book")
+				{
+					if (!string.IsNullOrEmpty(BookItem))
+					{
+						var item = new RewardDef
+						{
+							Kind = "item", Name = BookItem, Count = 1,
+							Category = RewardCategory.Loot,
+						};
+						var res = InventoryDelivery.Deliver(item, null);
+						ok = res.Delivered;
+						DeliveredCount = res.Count;
+						DeliveryWhereKey = InventoryDelivery.PlaceKey(res.Place);
+						string text = PlayerAccess.Loc("caseLootBook") + ": " + PlayerAccess.ItemName(BookItem);
+						lines.Add(text);
+						lines.Add(PlayerAccess.Loc(ok
+							? InventoryDelivery.PlaceKey(res.Place) : "casePlaceFailed"));
+					}
+					else
+					{
+						lines.Add(PlayerAccess.Loc("caseLootBook") + ": -");
+					}
+				}
+				Log.Out("[CasesMod][open] приз миром: " + Describe(r) + " -> " + (ok ? "выдан" : "не выдан"));
+			}
+			catch (Exception ex)
+			{
+				Log.Out("[CasesMod][open] ApplyWorldReward: " + ex.Message);
+			}
+			return ok;
 		}
 
 		// Идемпотентно: сколько бы раз ни вызвали (закрытие окна, конец анимации,
@@ -245,7 +386,33 @@ namespace CasesMod
 				else if (Reward != null)
 				{
 					var lines = new List<string>();
-					if (Reward.Kind == "item")
+					if (IsWorldReward(Reward))
+					{
+						// 2.5: на ленте выпал сундук, сейф, книга или AirDrop.
+						// Предмета в рюкзак нет: приз ровно один, как и на ленте.
+						DeliveredOk = ApplyWorldReward(Reward, lines);
+					}
+					else if (Reward.Kind == "demolisher")
+					{
+						// Джекпот «Демолишер»: событие мира, как зомби-джекпот. Спавнит владелец мира,
+						// клиент дедика шлёт заявку. 10 подрывников вокруг игрока.
+						bool local = PlayerAccess.IsAuthority;
+						bool sent = false;
+						int spawned = 0;
+						if (local) spawned = SpawnDemolishers(PlayerAccess.Player, Reward.Count);
+						else sent = NetBridge.RequestDemolisher(Tier, Case != null ? Case.Rewards.IndexOf(Reward) : -1);
+						DemolisherSpawned = spawned;
+						var dlines = new List<string>();
+						string dhead = PlayerAccess.Loc("caseDemolisherJackpot");
+						if (local) dhead += " (" + spawned + ")";
+						dlines.Add(dhead);
+						if (!local) dlines.Add(PlayerAccess.Loc(sent ? "caseServerRequest" : "caseServerFailed"));
+						ResultLines = dlines.ToArray();
+						PlayerAccess.Tooltip(PlayerAccess.Loc("caseDemolisherJackpot"));
+						DeliveredOk = local ? spawned > 0 : sent;
+						Log.Out("[CasesMod][demolisher] джекпот: " + (local ? ("спавн " + spawned) : (sent ? "заявка отправлена" : "заявка не ушла")));
+					}
+					else if (Reward.Kind == "item")
 					{
 						var res = InventoryDelivery.Deliver(Reward, Case);
 						DeliveredOk = res.Delivered;
@@ -297,7 +464,10 @@ namespace CasesMod
 					ResultLines = new[] { PlayerAccess.Loc("caseEmptyPool") };
 					Log.Out("[CasesMod][open] пустой пул наград: выдача невозможна");
 				}
-				CaseOverlay.PlayWinSound();
+				// Свой звук на каждый исход: выигрыш, зомби-джекпот, орда.
+				CaseAudio.PlayOutcome(IsZombie, Reward);
+				CaseProgress.RecordReward(Case, Reward, IsZombie, DemolisherSpawned, HordeTriggered, BookItem);
+				CaseAnnouncements.Announce(Case, Reward, IsZombie, DemolisherSpawned, HordeTriggered, BookItem);
 			}
 			catch (Exception ex)
 			{
@@ -311,6 +481,47 @@ namespace CasesMod
 
 		// Ответ сервера на заявку: показываем реальное число зомби или подтверждение орды.
 		// Приходит отдельным пакетом уже после ApplyPending, поэтому окно обновляем на месте.
+		// Спавн подрывников: переиспользуем кольцевой поиск зомби-джекпота,
+		// подставив свой пул и количество во временный кейс.
+		public static int SpawnDemolishers(EntityPlayer p, int count)
+		{
+			try
+			{
+				if (p == null) return 0;
+				int n = Mathf.Clamp(count <= 0 ? 10 : count, 1, 40);
+				var tmp = new CaseDef
+				{
+					Tier = Tier,
+					ZombiePool = new[] { "zombieDemolition" },
+					ZombieCount = n,
+				};
+				int spawned = ZombieJackpotService.TriggerFor(tmp, p, p.GetPosition());
+				Log.Out("[CasesMod][demolisher] спавн: " + spawned + " из " + n);
+				return spawned;
+			}
+			catch (Exception ex) { Log.Out("[CasesMod][demolisher] спавн: " + ex.Message); return 0; }
+		}
+
+		// Ответ сервера на заявку клиента: показываем фактическое число.
+		public static void OnServerDemolisherReply(int count)
+		{
+			try
+			{
+				DemolisherSpawned = count;
+				string head = PlayerAccess.Loc("caseDemolisherJackpot") + " (" + count + ")";
+				if (ResultLines != null && ResultLines.Length > 0)
+				{
+					var lines = new List<string>(ResultLines);
+					lines[0] = head;
+					lines.Remove(PlayerAccess.Loc("caseServerRequest"));
+					ResultLines = lines.ToArray();
+				}
+				PlayerAccess.Tooltip(head);
+				Log.Out("[CasesMod][net] сервер подтвердил джекпот демолишеров: " + count);
+			}
+			catch (Exception ex) { Log.Out("[CasesMod][demolisher] ответ сервера: " + ex.Message); }
+		}
+
 		public static void OnServerSpawnReply(bool jackpot, int count)
 		{
 			try
@@ -345,10 +556,12 @@ namespace CasesMod
 
 		public static void Finish()
 		{
+			CaseAudio.StopAll();
 			State = OpenState.Idle;
 			Strip.Clear(); StripKinds.Clear(); StripItems.Clear();
 			ResultLines = new string[0];
 			BoostLines = new string[0];
+			BookItem = null;
 			Reward = null;
 			IsZombie = false;
 			applied = false;

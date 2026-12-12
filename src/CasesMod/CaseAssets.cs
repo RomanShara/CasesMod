@@ -87,7 +87,7 @@ namespace CasesMod
 			}
 
 			string icons = System.IO.Path.Combine(t, "icons");
-			foreach (var k in new[] { "weapon", "tool", "armor", "ammo", "consumable", "mod", "resource", "sp", "buff", "zombie", "horde", "missing" })
+			foreach (var k in new[] { "weapon", "tool", "armor", "ammo", "consumable", "mod", "resource", "sp", "buff", "zombie", "horde", "demolisher", "missing" })
 			{
 				var tex = LoadPng(System.IO.Path.Combine(icons, "icon_" + k + ".png"));
 				if (tex != null) kindIcons[k] = tex;

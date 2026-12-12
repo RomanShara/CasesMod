@@ -42,9 +42,35 @@ namespace CasesMod
 			return Send(NetPackageCaseEvent.KindJackpotRequest, tier);
 		}
 
+		// 2.6: index записи в CaseDef.Rewards. Число зомби сервер берёт из своего конфига,
+		// чтобы клиент не мог заказать себе любое количество.
+		public static bool RequestDemolisher(int tier, int index)
+		{
+			return Send(NetPackageCaseEvent.KindDemolisherRequest, tier, index);
+		}
+
 		public static bool RequestHorde(int tier)
 		{
 			return Send(NetPackageCaseEvent.KindHordeRequest, tier);
+		}
+
+		// 2.5: index записи в CaseDef.Extra. Имя блока не шлём, сервер берёт его
+		// из своего конфига, чтобы клиент не мог подсунуть свой block name.
+		public static bool RequestExtra(int tier, int index)
+		{
+			return Send(NetPackageCaseEvent.KindExtraRequest, tier, index);
+		}
+
+		// 3.0 XUi: общий путь для действий окна. payload это id контракта
+		// для награды; остальные действия его не используют.
+		public static bool RequestUi(byte action, int tier, int amount, string id)
+		{
+			return Send(action, tier, amount, id ?? "");
+		}
+
+		public static bool RequestData()
+		{
+			return Send(NetPackageCaseEvent.KindUiDataRequest, 0, 0);
 		}
 
 		// Знает ли сервер наш пакет. Карта id приходит от сервера при подключении:
@@ -63,14 +89,14 @@ namespace CasesMod
 			}
 		}
 
-		private static bool Send(byte kind, int tier)
+		private static bool Send(byte kind, int tier, int count = 0, string payload = "")
 		{
 			try
 			{
 				if (!CanRequest) { Log.Out("[CasesMod][net] заявка не отправлена: нет соединения с сервером"); return false; }
-				var pkg = NetPackageManager.GetPackage<NetPackageCaseEvent>().Setup(kind, tier, 0);
+				var pkg = NetPackageManager.GetPackage<NetPackageCaseEvent>().Setup(kind, tier, count, payload);
 				ConnectionManager.Instance.SendToServer(pkg, true);
-				Log.Out("[CasesMod][net] заявка отправлена: kind=" + kind + " тир=" + tier);
+				Log.Out("[CasesMod][net] заявка отправлена: kind=" + kind + " тир=" + tier + " запись=" + count);
 				return true;
 			}
 			catch (Exception ex)

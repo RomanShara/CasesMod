@@ -1,8 +1,6 @@
 # Case Roulette
 
-![Banner](docs/screenshots/banner.png)
-
-A CS2-style case roulette mod for 7 Days to Die (V3.3 / V3.4). Five tiers of cases and tokens, a casino-style native XUi window with sound, boosted gear, zombie jackpot and wandering horde.
+A CS2-style case roulette mod for 7 Days to Die (V3.3 / V3.4). Five tiers of cases and tokens, a native XUi window with sound, boosted gear, zombie jackpot and wandering horde.
 
 Spin with a token via Use. Single player, host or dedicated server (same mod version on the server and on every client).
 
@@ -20,53 +18,31 @@ Spin with a token via Use. Single player, host or dedicated server (same mod ver
 - UltraWide (21:9, 32:9) support: the roulette window is centered on any aspect ratio.
 - Server-authoritative progress: progress is stored by Steam ID / Platform ID, not by character name.
 
-## Screenshots
-
-![Header](docs/screenshots/header.png)
-
-![Cases](docs/screenshots/poster-cases.png)
-
-![Tokens](docs/screenshots/poster-tokens.png)
-
-![How to get cases and tokens](docs/screenshots/poster-howto.png)
-
 ## Requirements
 
 - 7 Days to Die V3.3 or V3.4.
 - .NET SDK for building (targets net48).
-- Python 3 for helper scripts.
+- The game must provide the referenced assemblies (Assembly-CSharp, NGUI, LogLibrary, UnityEngine modules, 0Harmony, and GearsAPI.dll in `src/CasesMod/ModFiles`).
 
 ## Build
 
-```
-cd src/CasesMod-2.0
+```bash
+cd src/CasesMod
 dotnet build -c Debug -p:SevenDaysToDieDir="E:\\7 Days To Die"
 ```
 
-Run static checks:
-
-```
-py -3 scripts/check_mod_static.py
-```
-
-Deploy:
-
-```
-py -3 scripts/deploy_mod.py --no-build
-```
+The built DLL is `src/CasesMod/bin/Debug/net48/CasesMod.dll`. Copy it to `mod/Zzzzzzzzzzzzzz_CasesMod/CasesMod.dll`, then copy the folder `mod/Zzzzzzzzzzzzzz_CasesMod` into `E:\7 Days To Die\Mods\`.
 
 ## Project layout
 
 ```
-src/CasesMod          C# mod source (net48)
-src/CasesMod-2.0      active development version
-scripts               build, deploy, static checks, generators
-docs/screenshots      UI screenshots for README
+src/CasesMod    C# mod source (net48) and build project
+mod/...         Game resources for the ready mod (XML, XUi, localization, textures, sounds)
 ```
 
 ## Getting cases and tokens
 
-Cases and tokens are crafted at a workbench, found in safes and buried treasure, or bought from traders. Cases and tokens are crafted at a workbench, found in safes and buried treasure, or bought from traders.
+Cases and tokens are crafted at a workbench, found in safes and buried treasure, or bought from traders.
 
 ## License
 

@@ -1,0 +1,1414 @@
+<configs>
+	<append xpath="/lootcontainers/lootgroup[@name='groupAirDrop']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupAmbulance']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupAmmoPileLarge']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupAmmoPileMed']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupAmmoPileSmall']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupAmmoRackDisplay']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupArmorParts']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupArmorScaled']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupArmyTruck']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupBackpacks']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupBathtub']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupBattBank']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupBeerCooler']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupBirdNest']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupBookPile']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupBookcase']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupCampingTents']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupCardboardBox']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupCars']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupCaskets']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupCementMixerLoot']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupChemPileLarge']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupChemPileMed']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupChemPileSmall']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupChemistryStationLoot']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupCloset']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupCoffeeMaker']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupCoffins']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupConstructionCrate']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupCooler']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupCoolerMedical']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupCrackabookCrate']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupCrackabookShelves']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupCupboard']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupDesks']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupDewCollector']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupDishwasherJunk']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupDumpster']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupFarmTruck']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupFastFoodGarbage']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupFileCabinet']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupFireTruck']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupFoodPileLarge']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupFoodPileMed']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupFoodPileSmall']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupFootlocker']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupForge']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupGarage']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupGarbage']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupGenBank']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupGrills']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupGunRack']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupHiddenStash']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupInfestedT1']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupInfestedT2']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupInfestedT3']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupInfestedT4']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupInfestedT5']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupJunk']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupLaundry']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupLiquorPileLarge']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupLiquorPileMed']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupLiquorPileSmall']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupLocker']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupLuggage']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupMailbox']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupMedicalPileLarge']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupMedicalPileMed']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupMedicalPileSmall']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupMedicineCabinet']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupMicrowave']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupMilitaryFootlocker']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupMoPower']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupMoPowerShelves']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupMorticianDrawer']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupNightstand']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupOldWestChest']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupOven']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupPOIStorageBox']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupPassNGas']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupPigTrough']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupPoliceCar']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupPoliceCarBonus']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupPopNPillsCrate']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupPopnpillsShelves']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupPurse']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupQuestRewardSkillMagazinesAll']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupRefrigerator']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupRollingToolbox']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupRottenChest']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupSavageCountryCrate']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupShamwayCooler']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupShamwayCrate']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupShamwayFreezer']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupShamwayProduce']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupShamwayShelves']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupShoppingCart']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupSingleBooks']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupSinks']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupSodaFountain']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupSuperCornFootlocker']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupToilet']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupToolbox']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupUtilityCart']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupWaterCooler']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupWoodenChest']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupWorkbenchLoot']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupWorkingStiffs01']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupWorkingStiffsCrate']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_44magnumammo']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_4x4']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_762ammo']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_9mmammo']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_AK47']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_Gyro']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_M60']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_T1_Home_Run_Rewards']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_T1_Rewards']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_T2_Home_Run_Rewards']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_T2_Rewards']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_T3_Home_Run_Rewards']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_T3_Rewards']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_T4_Home_Run_Rewards']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_T4_Rewards']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_T5_Home_Run_Rewards']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_TacticalAR']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_ammo0']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_ammo1']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_ammo2']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_ammo3']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_ammospecial0']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_ammospecial1']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorAssassin']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorAthletic']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorBiker']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorCommando']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorEnforcer']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorFarmer']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorLumberjack']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorMiner']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorNerd']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorNomad']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorPreacher']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorRaider']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorRanger']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorRogue']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_armorScavenger']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_autoshotgun']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_bandage']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_bicycle']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_bitonlydrinklarge']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_bitonlydrinkmedium']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_bitonlydrinksmall']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_bitonlyfoodlarge']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_bitonlyfoodmedium']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_bitonlyfoodsmall']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_books1']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_books2']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_books3']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_bowarrow']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_builder_box1']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_builder_box2']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_builder_box3']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_candysupplies']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_compoundbow']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_compoundcrossbow']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_desertVulture']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_doubleshotgun']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_dynamite']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_electrical1']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_electrical2']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_farmer_box1']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_farmer_box2']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_firstaidbandage']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_firstaidkit']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_foodanddrinkT0']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_foodanddrinkT1']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_foodanddrinkT2']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_foodanddrinkT3']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_honey']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_huntingrifle']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_ironcrossbow']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_leveractionrifle']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_magnum']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_medicine1']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_medicine2']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_medicine3']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_megacrush']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_minibike']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_molotov']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_motorcycle']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_pipebomb']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_pistol']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_pumpshotgun']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_repairkits']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_resources0']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_resources1']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_resources2']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_resources3']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_robo2']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_robo3']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_shotgunammo']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_sniperrifle']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier0armorplus']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier0machinegun']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier0pistol']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier0rifle']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier0shotgun']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier0weapon']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier1armorplus']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier1mods']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier1weapon']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier2armorplus']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier2mods']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier2weapon']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier3mods']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tier3weapon']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tool1']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tool2']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_tool3']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_treasuresupplies']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_utilitysupplies1']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_utilitysupplies2']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='twitch_woodenbow']">
+		<item name="caseTokenCommon" prob="0.08" force_prob="true"/>
+		<item name="caseTokenUncommon" prob="0.0525" force_prob="true"/>
+		<item name="caseCommon" prob="0.0425" force_prob="true"/>
+		<item name="caseUncommon" prob="0.025" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupReinforcedChestT2']">
+		<item name="caseTokenRare" prob="0.11" force_prob="true"/>
+		<item name="caseRare" prob="0.05" force_prob="true"/>
+		<item name="caseTokenLegendary" prob="0.05" force_prob="true"/>
+		<item name="caseLegendary" prob="0.02" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupReinforcedChestT3']">
+		<item name="caseTokenRare" prob="0.11" force_prob="true"/>
+		<item name="caseRare" prob="0.05" force_prob="true"/>
+		<item name="caseTokenLegendary" prob="0.05" force_prob="true"/>
+		<item name="caseLegendary" prob="0.02" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupHardenedChestT4']">
+		<item name="caseTokenRare" prob="0.11" force_prob="true"/>
+		<item name="caseRare" prob="0.05" force_prob="true"/>
+		<item name="caseTokenLegendary" prob="0.05" force_prob="true"/>
+		<item name="caseLegendary" prob="0.02" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupHardenedChestT5']">
+		<item name="caseTokenRare" prob="0.11" force_prob="true"/>
+		<item name="caseRare" prob="0.05" force_prob="true"/>
+		<item name="caseTokenLegendary" prob="0.05" force_prob="true"/>
+		<item name="caseLegendary" prob="0.02" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupShotgunMessiahCrate']">
+		<item name="caseTokenRare" prob="0.11" force_prob="true"/>
+		<item name="caseRare" prob="0.05" force_prob="true"/>
+		<item name="caseTokenLegendary" prob="0.05" force_prob="true"/>
+		<item name="caseLegendary" prob="0.02" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupAmmoMunitions']">
+		<item name="caseTokenRare" prob="0.11" force_prob="true"/>
+		<item name="caseRare" prob="0.05" force_prob="true"/>
+		<item name="caseTokenLegendary" prob="0.05" force_prob="true"/>
+		<item name="caseLegendary" prob="0.02" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupZpackReg']">
+		<item name="caseTokenEpic" prob="0.18" force_prob="true"/>
+		<item name="caseEpic" prob="0.08" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupZpackNurse']">
+		<item name="caseTokenEpic" prob="0.18" force_prob="true"/>
+		<item name="caseEpic" prob="0.08" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupZpackLab']">
+		<item name="caseTokenEpic" prob="0.18" force_prob="true"/>
+		<item name="caseEpic" prob="0.08" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupZpackUtility']">
+		<item name="caseTokenEpic" prob="0.18" force_prob="true"/>
+		<item name="caseEpic" prob="0.08" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupZpackSoldier']">
+		<item name="caseTokenEpic" prob="0.18" force_prob="true"/>
+		<item name="caseEpic" prob="0.08" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupZpackThug']">
+		<item name="caseTokenEpic" prob="0.18" force_prob="true"/>
+		<item name="caseEpic" prob="0.08" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupZpackStrong']">
+		<item name="caseTokenEpic" prob="0.18" force_prob="true"/>
+		<item name="caseEpic" prob="0.08" force_prob="true"/>
+	</append>
+	<append xpath="/lootcontainers/lootgroup[@name='groupZpackBoss']">
+		<item name="caseTokenEpic" prob="0.18" force_prob="true"/>
+		<item name="caseEpic" prob="0.08" force_prob="true"/>
+	</append>
+</configs>
