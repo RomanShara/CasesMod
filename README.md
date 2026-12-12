@@ -31,7 +31,7 @@ cd src/CasesMod
 dotnet build -c Debug -p:SevenDaysToDieDir="E:\\7 Days To Die"
 ```
 
-The built DLL is `src/CasesMod/bin/Debug/net48/CasesMod.dll`. Copy it to `mod/Zzzzzzzzzzzzzz_CasesMod/CasesMod.dll`, then copy the folder `mod/Zzzzzzzzzzzzzz_CasesMod` into `E:\7 Days To Die\Mods\`.
+The built DLL is `src/CasesMod/bin/Debug/net48/CasesMod.dll`. Copy it to `mod/Zzzzzzzzzzzzzzzz_CasesMod/CasesMod.dll`, then copy the folder `mod/Zzzzzzzzzzzzzzzz_CasesMod` into `E:\7 Days To Die\Mods\`.
 
 ## Project layout
 
