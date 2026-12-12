@@ -33,13 +33,14 @@ Python/
 *.7z
 *.rar
 
-# Images and screenshots (except docs/screenshots and mod resources)
+# Images and screenshots (except docs/screenshots, screenshots and mod resources)
 *.png
 *.jpg
 *.jpeg
 *.gif
 *.bmp
 !docs/screenshots/*.png
+!screenshots/*.jpg
 !mod/**/*.png
 
 # Build artifacts
