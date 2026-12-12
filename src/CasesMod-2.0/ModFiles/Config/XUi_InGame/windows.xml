@@ -1,0 +1,815 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- СГЕНЕРИРОВАНО src/CasesMod-2.0/gen_case_window_xml.py: правь генератор, а не этот файл. -->
+<configs>
+	<append xpath="/windows">
+		<window name="windowCaseOpening" anchor="TopLeft" pos="0,0" width="1920" height="1080" cursor_area="true" depth="40" controller="CasesMod.XUiC_CaseWindow, CasesMod">
+			<sprite depth="0" name="scrim" pos="-540,360" width="3000" height="1800" atlas="CaseUiAtlas" sprite="ui_scrim" />
+			<sprite depth="2" name="windowFrame" pos="44,-8" width="1832" height="1028" atlas="CaseUiAtlas" sprite="ui_window" type="sliced" fillcenter="true" />
+			<sprite depth="3" name="bgHall" pos="0,0" width="1920" height="1080" atlas="CaseUiAtlas" sprite="ui_bg_hall" />
+			<sprite depth="15" name="uiLogo" pos="26,-2" width="240" height="148" atlas="CaseUiAtlas" sprite="ui_logo" />
+			<sprite depth="7" name="tabBarBg" pos="356,-84" width="1372" height="68" atlas="CaseUiAtlas" sprite="ui_tabbar" type="sliced" fillcenter="true" />
+			<rect depth="8" name="tab0" pos="368,-88" width="216" height="60" style="press, hover">
+			<sprite depth="9" name="tabBg0" pos="0,0" width="216" height="60" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="tabIcon0" pos="16,-14" width="32" height="32" atlas="CaseUiAtlas" sprite="icon_roulette" />
+			<label depth="10" name="tabLbl0" pos="58,-15" width="148" height="30" font_size="18" color="238,240,244,255" justify="left" pivot="left" text_key="caseTabRoulette" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_tab0" pos="0,0" width="216" height="60" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="8" name="tab1" pos="592,-88" width="216" height="60" style="press, hover">
+			<sprite depth="9" name="tabBg1" pos="0,0" width="216" height="60" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="tabIcon1" pos="16,-14" width="32" height="32" atlas="CaseUiAtlas" sprite="icon_contracts" />
+			<label depth="10" name="tabLbl1" pos="58,-15" width="148" height="30" font_size="18" color="238,240,244,255" justify="left" pivot="left" text_key="caseTabContracts" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_tab1" pos="0,0" width="216" height="60" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="8" name="tab2" pos="816,-88" width="216" height="60" style="press, hover">
+			<sprite depth="9" name="tabBg2" pos="0,0" width="216" height="60" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="tabIcon2" pos="16,-14" width="32" height="32" atlas="CaseUiAtlas" sprite="icon_exchange" />
+			<label depth="10" name="tabLbl2" pos="58,-15" width="148" height="30" font_size="18" color="238,240,244,255" justify="left" pivot="left" text_key="caseTabExchange" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_tab2" pos="0,0" width="216" height="60" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="8" name="tab3" pos="1040,-88" width="216" height="60" style="press, hover">
+			<sprite depth="9" name="tabBg3" pos="0,0" width="216" height="60" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="tabIcon3" pos="16,-14" width="32" height="32" atlas="CaseUiAtlas" sprite="icon_collection" />
+			<label depth="10" name="tabLbl3" pos="58,-15" width="148" height="30" font_size="18" color="238,240,244,255" justify="left" pivot="left" text_key="caseTabCollection" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_tab3" pos="0,0" width="216" height="60" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="8" name="tab4" pos="1264,-88" width="216" height="60" style="press, hover">
+			<sprite depth="9" name="tabBg4" pos="0,0" width="216" height="60" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="tabIcon4" pos="16,-14" width="32" height="32" atlas="CaseUiAtlas" sprite="icon_stats" />
+			<label depth="10" name="tabLbl4" pos="58,-15" width="148" height="30" font_size="18" color="238,240,244,255" justify="left" pivot="left" text_key="caseTabHistory" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_tab4" pos="0,0" width="216" height="60" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="8" name="tab5" pos="1488,-88" width="216" height="60" style="press, hover">
+			<sprite depth="9" name="tabBg5" pos="0,0" width="216" height="60" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="tabIcon5" pos="16,-14" width="32" height="32" atlas="CaseUiAtlas" sprite="icon_settings" />
+			<label depth="10" name="tabLbl5" pos="58,-15" width="148" height="30" font_size="18" color="238,240,244,255" justify="left" pivot="left" text_key="caseTabSound" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_tab5" pos="0,0" width="216" height="60" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="12" name="chipTokens" pos="1372,-22" width="192" height="48" style="press, hover">
+			<sprite depth="12" pos="0,0" width="192" height="48" atlas="CaseUiAtlas" sprite="ui_chip" type="sliced" fillcenter="true" />
+			<sprite depth="13" name="tokenSpriteChip" pos="12,-7" width="34" height="34" atlas="CaseUiAtlas" />
+			<label depth="14" name="tokensCount" pos="54,-31" width="120" height="30" font_size="22" color="238,240,244,255" justify="center" pivot="left" />
+			<sprite depth="95" name="hv_chipTokens" pos="0,0" width="192" height="48" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="12" name="chipCases" pos="1578,-22" width="192" height="48" style="press, hover">
+			<sprite depth="12" pos="0,0" width="192" height="48" atlas="CaseUiAtlas" sprite="ui_chip" type="sliced" fillcenter="true" />
+			<sprite depth="13" name="caseSpriteChip" pos="12,-7" width="34" height="34" atlas="CaseUiAtlas" />
+			<label depth="14" name="casesCount" pos="54,-31" width="120" height="30" font_size="22" color="238,240,244,255" justify="center" pivot="left" />
+			<sprite depth="95" name="hv_chipCases" pos="0,0" width="192" height="48" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="12" name="btnClose" pos="1824,-20" width="52" height="52" style="press, hover">
+			<sprite depth="12" pos="0,0" width="52" height="52" atlas="CaseUiAtlas" sprite="ui_chip" type="sliced" fillcenter="true" />
+			<sprite depth="13" pos="12,-12" width="28" height="28" atlas="CaseUiAtlas" sprite="icon_close" />
+			<sprite depth="95" name="hv_btnClose" pos="0,0" width="52" height="52" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect name="rouletteScene" pos="0,0" width="1920" height="1080" depth="5" ignoreparentpadding="true">
+			<sprite depth="20" name="railBand" pos="-540,-484" width="3000" height="216" atlas="CaseUiAtlas" sprite="ui_rail" type="sliced" fillcenter="true" />
+			<sprite depth="36" name="sideBalance" pos="64,-160" width="352" height="236" atlas="CaseUiAtlas" sprite="ui_neon_panel" type="sliced" fillcenter="true" />
+			<label depth="38" pos="88,-184" width="304" height="26" font_size="17" color="238,240,244,255" justify="left" pivot="left" text_key="caseBalanceTitle" />
+			<sprite depth="38" pos="370,-180" width="20" height="20" atlas="CaseUiAtlas" sprite="icon_info" />
+			<sprite depth="38" name="sideTokenIcon" pos="88,-226" width="40" height="40" atlas="CaseUiAtlas" />
+			<label depth="38" name="sideTokens" pos="140,-230" width="220" height="34" font_size="26" color="238,240,244,255" justify="left" pivot="left" />
+			<sprite depth="38" name="sideCaseIcon" pos="88,-292" width="40" height="40" atlas="CaseUiAtlas" />
+			<label depth="38" name="sideCases" pos="140,-296" width="220" height="34" font_size="26" color="238,240,244,255" justify="left" pivot="left" />
+			<sprite depth="37" name="sideTotal" pos="64,-872" width="352" height="56" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="38" pos="80,-886" width="34" height="34" atlas="CaseUiAtlas" sprite="icon_trophy" />
+			<label depth="38" name="sideTotalText" pos="126,-886" width="274" height="28" font_size="16" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="6" name="heroBg" pos="416,-160" width="944" height="304" atlas="CaseUiAtlas" sprite="ui_hero_glass" type="sliced" fillcenter="true" />
+			<label depth="10" name="promo1" pos="444,-184" width="420" height="32" font_size="21" color="255,186,62,255" justify="left" pivot="left" text_key="casePromo1" />
+			<label depth="10" name="promo2" pos="444,-216" width="420" height="32" font_size="21" color="255,186,62,255" justify="left" pivot="left" text_key="casePromo2" />
+			<label depth="10" name="promo3" pos="444,-248" width="420" height="32" font_size="21" color="255,186,62,255" justify="left" pivot="left" text_key="casePromo3" />
+			<rect depth="12" name="tierTab0" pos="900,-170" width="84" height="38" style="press, hover">
+			<sprite depth="13" name="tierTabBg0" pos="0,0" width="84" height="38" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<label depth="14" name="tierTabLbl0" pos="42,-7" width="80" height="24" font_size="13" color="238,240,244,255" justify="center" pivot="center" text_key="caseTierShort1" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_tierTab0" pos="0,0" width="84" height="38" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="12" name="tierTab1" pos="988,-170" width="84" height="38" style="press, hover">
+			<sprite depth="13" name="tierTabBg1" pos="0,0" width="84" height="38" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<label depth="14" name="tierTabLbl1" pos="42,-7" width="80" height="24" font_size="13" color="238,240,244,255" justify="center" pivot="center" text_key="caseTierShort2" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_tierTab1" pos="0,0" width="84" height="38" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="12" name="tierTab2" pos="1076,-170" width="84" height="38" style="press, hover">
+			<sprite depth="13" name="tierTabBg2" pos="0,0" width="84" height="38" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<label depth="14" name="tierTabLbl2" pos="42,-7" width="80" height="24" font_size="13" color="238,240,244,255" justify="center" pivot="center" text_key="caseTierShort3" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_tierTab2" pos="0,0" width="84" height="38" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="12" name="tierTab3" pos="1164,-170" width="84" height="38" style="press, hover">
+			<sprite depth="13" name="tierTabBg3" pos="0,0" width="84" height="38" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<label depth="14" name="tierTabLbl3" pos="42,-7" width="80" height="24" font_size="13" color="238,240,244,255" justify="center" pivot="center" text_key="caseTierShort4" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_tierTab3" pos="0,0" width="84" height="38" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="12" name="tierTab4" pos="1252,-170" width="84" height="38" style="press, hover">
+			<sprite depth="13" name="tierTabBg4" pos="0,0" width="84" height="38" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<label depth="14" name="tierTabLbl4" pos="42,-7" width="80" height="24" font_size="13" color="238,240,244,255" justify="center" pivot="center" text_key="caseTierShort5" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_tierTab4" pos="0,0" width="84" height="38" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<sprite depth="12" name="caseArt" pos="770,-186" width="220" height="220" atlas="CaseUiAtlas" />
+			<label depth="12" name="costHintLabel" pos="444,-298" width="300" height="20" font_size="12" color="164,172,184,255" justify="left" pivot="left" text_key="caseCostLine" overflow="shrinkcontent" />
+			<sprite depth="8" name="chanceCard" pos="1376,-160" width="480" height="194" atlas="CaseUiAtlas" sprite="ui_chance" type="sliced" fillcenter="true" />
+			<label depth="10" name="chanceTitle" pos="1400,-182" width="300" height="26" font_size="16" color="205,212,222,255" justify="left" pivot="left" text_key="caseJackpotChance" />
+			<label depth="10" name="chanceValue" pos="1400,-212" width="230" height="74" font_size="54" color="255,186,62,255" justify="left" pivot="left" />
+			<label depth="10" name="chanceSub" pos="1400,-292" width="236" height="24" font_size="14" color="205,212,222,255" justify="left" pivot="left" text_key="caseChanceSub" />
+			<sprite depth="9" name="costTile" pos="1376,-370" width="480" height="94" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" pos="1396,-392" width="42" height="42" atlas="CaseUiAtlas" sprite="icon_info" />
+			<label depth="10" name="costTileTitle" pos="1450,-390" width="380" height="24" font_size="15" color="205,212,222,255" justify="left" pivot="left" text_key="caseCostTileTitle" />
+			<label depth="10" name="costTileValue" pos="1450,-420" width="380" height="26" font_size="16" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<rect depth="21" name="strip" pos="0,-494" width="1920" height="196" ignoreparentpadding="true">
+			<rect depth="21" name="cell0" pos="0,0" width="172" height="196">
+			<sprite depth="22" name="bg0" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame0" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon0" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon0" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl0" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell1" pos="180,0" width="172" height="196">
+			<sprite depth="22" name="bg1" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame1" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon1" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon1" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl1" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell2" pos="360,0" width="172" height="196">
+			<sprite depth="22" name="bg2" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame2" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon2" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon2" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl2" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell3" pos="540,0" width="172" height="196">
+			<sprite depth="22" name="bg3" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame3" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon3" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon3" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl3" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell4" pos="720,0" width="172" height="196">
+			<sprite depth="22" name="bg4" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame4" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon4" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon4" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl4" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell5" pos="900,0" width="172" height="196">
+			<sprite depth="22" name="bg5" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame5" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon5" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon5" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl5" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell6" pos="1080,0" width="172" height="196">
+			<sprite depth="22" name="bg6" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame6" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon6" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon6" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl6" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell7" pos="1260,0" width="172" height="196">
+			<sprite depth="22" name="bg7" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame7" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon7" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon7" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl7" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell8" pos="1440,0" width="172" height="196">
+			<sprite depth="22" name="bg8" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame8" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon8" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon8" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl8" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell9" pos="1620,0" width="172" height="196">
+			<sprite depth="22" name="bg9" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame9" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon9" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon9" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl9" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell10" pos="1800,0" width="172" height="196">
+			<sprite depth="22" name="bg10" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame10" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon10" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon10" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl10" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell11" pos="1980,0" width="172" height="196">
+			<sprite depth="22" name="bg11" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame11" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon11" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon11" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl11" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell12" pos="2160,0" width="172" height="196">
+			<sprite depth="22" name="bg12" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame12" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon12" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon12" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl12" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell13" pos="2340,0" width="172" height="196">
+			<sprite depth="22" name="bg13" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame13" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon13" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon13" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl13" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell14" pos="2520,0" width="172" height="196">
+			<sprite depth="22" name="bg14" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame14" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon14" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon14" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl14" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="21" name="cell15" pos="2700,0" width="172" height="196">
+			<sprite depth="22" name="bg15" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell" type="sliced" fillcenter="true" />
+			<sprite depth="23" name="frame15" pos="0,0" width="172" height="196" atlas="CaseUiAtlas" sprite="ui_cell_weapon" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="24" name="icon15" pos="24,-16" width="104" height="104" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="24" name="kicon15" pos="24,-16" width="104" height="104" atlas="CaseUiAtlas" visible="false" />
+			<label depth="25" name="lbl15" pos="86,-128" width="156" height="62" font_size="16" color="205,212,222,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			</rect>
+			</rect>
+			<sprite depth="32" pos="0,-484" width="180" height="216" atlas="CaseUiAtlas" sprite="ui_fade_l" />
+			<sprite depth="32" pos="1720,-484" width="200" height="216" atlas="CaseUiAtlas" sprite="ui_fade_r" />
+			<sprite depth="31" pos="946,-482" width="28" height="16" atlas="CaseUiAtlas" sprite="ui_tip_down" />
+			<sprite depth="31" pos="946,-686" width="28" height="16" atlas="CaseUiAtlas" sprite="ui_tip_up" />
+			<rect depth="40" name="btnFast" pos="416,-728" width="260" height="84" style="press, hover">
+			<sprite depth="40" name="btnFastBg" pos="0,0" width="260" height="84" atlas="CaseUiAtlas" sprite="ui_btn_sec" type="sliced" fillcenter="true" />
+			<label depth="41" pos="130,-18" width="236" height="28" font_size="17" color="238,240,244,255" justify="center" pivot="center" text_key="caseFastOpen" overflow="shrinkcontent" />
+			<label depth="41" pos="130,-50" width="236" height="18" font_size="13" color="255,186,62,255" justify="center" pivot="center" text="[F]" />
+			<sprite depth="95" name="hv_btnFast" pos="0,0" width="260" height="84" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="40" name="btnOpen" pos="686,-728" width="320" height="84" style="press, hover">
+			<sprite depth="40" name="ctaSprite" pos="0,0" width="320" height="84" atlas="CaseUiAtlas" type="sliced" fillcenter="true" />
+			<label depth="41" name="ctaText" pos="160,-16" width="300" height="30" font_size="23" color="238,240,244,255" justify="center" pivot="center" />
+			<label depth="41" name="costOpen" pos="160,-48" width="300" height="18" font_size="13" color="255,204,92,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_btnOpen" pos="0,0" width="320" height="84" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="40" name="btnAgain" pos="1016,-728" width="280" height="84" style="press, hover">
+			<sprite depth="40" name="btnAgainBg" pos="0,0" width="280" height="84" atlas="CaseUiAtlas" sprite="ui_btn_sec" type="sliced" fillcenter="true" />
+			<label depth="41" name="btnAgainText" pos="140,-22" width="260" height="34" font_size="20" color="238,240,244,255" justify="center" pivot="center" text_key="caseAgain" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_btnAgain" pos="0,0" width="280" height="84" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="40" name="btnBatch" pos="1306,-728" width="550" height="84" style="press, hover">
+			<sprite depth="40" name="btnBatchBg" pos="0,0" width="560" height="84" atlas="CaseUiAtlas" sprite="ui_btn_sec" type="sliced" fillcenter="true" />
+			<label depth="41" name="btnBatchText" pos="280,-14" width="520" height="30" font_size="20" color="238,240,244,255" justify="center" pivot="center" text_key="caseBatch5" overflow="shrinkcontent" />
+			<label depth="41" name="costBatch" pos="280,-46" width="520" height="18" font_size="13" color="255,204,92,255" justify="center" pivot="center" overflow="shrinkcontent" />
+			<sprite depth="42" name="batchBadge" pos="498,-8" width="50" height="50" atlas="CaseUiAtlas" sprite="ui_badge" />
+			<label depth="43" pos="523,-21" width="50" height="26" font_size="16" color="238,240,244,255" justify="center" pivot="center" text="x5" />
+			<sprite depth="95" name="hv_btnBatch" pos="0,0" width="560" height="84" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<label depth="40" name="notice" pos="960,-830" width="1000" height="24" font_size="15" color="255,154,134,255" justify="center" pivot="center" visible="false" />
+			<sprite depth="8" name="bottomBand" pos="64,-962" width="1792" height="66" atlas="CaseUiAtlas" sprite="ui_band_purple" type="sliced" fillcenter="true" />
+			<sprite depth="10" pos="84,-976" width="32" height="32" atlas="CaseUiAtlas" sprite="icon_clock" />
+			<label depth="10" name="bottomReset" pos="128,-978" width="600" height="26" font_size="15" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="10" pos="1160,-978" width="500" height="26" font_size="15" color="255,232,196,255" justify="right" pivot="left" text_key="caseTagline" overflow="shrinkcontent" />
+			<rect depth="50" name="resultPlate" pos="416,-160" width="1440" height="304">
+			<sprite depth="51" name="resultPlateBg" pos="0,0" width="1440" height="304" atlas="CaseUiAtlas" sprite="ui_detail" type="sliced" fillcenter="true" visible="false" />
+			<sprite depth="52" name="tierLine" pos="0,0" width="1440" height="4" atlas="CaseUiAtlas" sprite="ui_line" color="63,155,245,255" visible="false" />
+			<sprite depth="53" name="rIcon" pos="52,-58" width="202" height="202" atlas="ItemIconAtlas" visible="false" />
+			<sprite depth="54" name="rKindIcon" pos="52,-58" width="202" height="202" atlas="CaseUiAtlas" visible="false" />
+			<label depth="54" name="rEyebrow" pos="300,-30" width="540" height="24" font_size="15" color="255,186,62,255" justify="left" pivot="left" visible="false" />
+			<label depth="54" name="rName" pos="300,-62" width="780" height="60" font_size="34" color="238,240,244,255" justify="left" pivot="left" visible="false" overflow="shrinkcontent" />
+			<rect depth="55" name="stamp" pos="1258,-22" width="146" height="34">
+			<sprite depth="56" name="stampBg" pos="0,0" width="146" height="34" atlas="CaseUiAtlas" sprite="ui_panel" type="sliced" fillcenter="true" visible="false" />
+			<label depth="57" name="rStamp" pos="73,-6" width="140" height="22" font_size="14" color="255,186,62,255" justify="center" pivot="center" visible="false" />
+			</rect>
+			<sprite depth="52" name="rTile1" pos="300,-140" width="260" height="130" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" visible="false" />
+			<label depth="54" name="rK1" pos="318,-160" width="220" height="22" font_size="13" color="138,146,158,255" justify="left" pivot="left" visible="false" />
+			<label depth="54" name="rV1" pos="318,-196" width="220" height="34" font_size="22" color="238,240,244,255" justify="left" pivot="left" visible="false" />
+			<sprite depth="52" name="rTile2" pos="578,-140" width="260" height="130" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" visible="false" />
+			<label depth="54" name="rK2" pos="596,-160" width="220" height="22" font_size="13" color="138,146,158,255" justify="left" pivot="left" visible="false" />
+			<label depth="54" name="rV2" pos="596,-196" width="220" height="34" font_size="22" color="238,240,244,255" justify="left" pivot="left" visible="false" />
+			<sprite depth="52" name="rTile3" pos="856,-140" width="540" height="130" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" visible="false" />
+			<label depth="54" name="rK3" pos="874,-160" width="500" height="22" font_size="13" color="138,146,158,255" justify="left" pivot="left" visible="false" />
+			<label depth="54" name="rV3" pos="874,-196" width="500" height="34" font_size="20" color="238,240,244,255" justify="left" pivot="left" visible="false" overflow="shrinkcontent" />
+			</rect>
+			<rect name="batchPanel" pos="160,-184" width="1600" height="712" depth="60" visible="false" ignoreparentpadding="true">
+			<sprite depth="60" pos="-160,184" width="1920" height="1080" atlas="CaseUiAtlas" sprite="ui_scrim" />
+			<sprite depth="61" pos="0,0" width="1600" height="712" atlas="CaseUiAtlas" sprite="ui_detail" type="sliced" fillcenter="true" />
+			<sprite depth="62" pos="0,0" width="1600" height="76" atlas="CaseUiAtlas" sprite="ui_tabbar" type="sliced" fillcenter="true" />
+			<label depth="64" pos="44,-24" width="1000" height="38" font_size="26" color="255,186,62,255" justify="left" pivot="left" text_key="caseBatchTitle" />
+			<rect depth="63" name="batchRow0" pos="44,-92" width="1512" height="86">
+			<sprite depth="64" pos="0,0" width="1512" height="86" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="65" name="batchAccent0" pos="2,-8" width="6" height="70" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<sprite depth="66" name="batchIcon0" pos="18,-13" width="60" height="60" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="66" name="batchKind0" pos="18,-13" width="60" height="60" atlas="CaseUiAtlas" sprite="kind_missing" visible="false" />
+			<label depth="66" name="batchLine0" pos="96,-24" width="1380" height="38" font_size="20" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="63" name="batchRow1" pos="44,-192" width="1512" height="86">
+			<sprite depth="64" pos="0,0" width="1512" height="86" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="65" name="batchAccent1" pos="2,-8" width="6" height="70" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<sprite depth="66" name="batchIcon1" pos="18,-13" width="60" height="60" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="66" name="batchKind1" pos="18,-13" width="60" height="60" atlas="CaseUiAtlas" sprite="kind_missing" visible="false" />
+			<label depth="66" name="batchLine1" pos="96,-24" width="1380" height="38" font_size="20" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="63" name="batchRow2" pos="44,-292" width="1512" height="86">
+			<sprite depth="64" pos="0,0" width="1512" height="86" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="65" name="batchAccent2" pos="2,-8" width="6" height="70" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<sprite depth="66" name="batchIcon2" pos="18,-13" width="60" height="60" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="66" name="batchKind2" pos="18,-13" width="60" height="60" atlas="CaseUiAtlas" sprite="kind_missing" visible="false" />
+			<label depth="66" name="batchLine2" pos="96,-24" width="1380" height="38" font_size="20" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="63" name="batchRow3" pos="44,-392" width="1512" height="86">
+			<sprite depth="64" pos="0,0" width="1512" height="86" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="65" name="batchAccent3" pos="2,-8" width="6" height="70" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<sprite depth="66" name="batchIcon3" pos="18,-13" width="60" height="60" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="66" name="batchKind3" pos="18,-13" width="60" height="60" atlas="CaseUiAtlas" sprite="kind_missing" visible="false" />
+			<label depth="66" name="batchLine3" pos="96,-24" width="1380" height="38" font_size="20" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			</rect>
+			<rect depth="63" name="batchRow4" pos="44,-492" width="1512" height="86">
+			<sprite depth="64" pos="0,0" width="1512" height="86" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="65" name="batchAccent4" pos="2,-8" width="6" height="70" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<sprite depth="66" name="batchIcon4" pos="18,-13" width="60" height="60" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="66" name="batchKind4" pos="18,-13" width="60" height="60" atlas="CaseUiAtlas" sprite="kind_missing" visible="false" />
+			<label depth="66" name="batchLine4" pos="96,-24" width="1380" height="38" font_size="20" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			</rect>
+			<label depth="64" name="batchTotal" pos="44,-622" width="900" height="34" font_size="21" color="255,186,62,255" justify="left" pivot="left" />
+			<rect depth="65" name="btnBatchDone" pos="1196,-610" width="360" height="68" style="press, hover">
+			<sprite depth="66" pos="0,0" width="360" height="68" atlas="CaseUiAtlas" sprite="ui_button" type="sliced" fillcenter="true" />
+			<label depth="67" pos="180,-20" width="340" height="28" font_size="20" color="238,240,244,255" justify="center" pivot="center" text_key="caseBatchClose" />
+			</rect>
+			</rect>
+			</rect>
+			<rect name="pagePanel" pos="44,-150" width="1832" height="886" depth="6" visible="false" ignoreparentpadding="true">
+				<rect name="pageContracts" pos="0,0" width="1832" height="886" depth="7" visible="false" ignoreparentpadding="true">
+			<label depth="10" pos="28,-22" width="680" height="34" font_size="24" color="238,240,244,255" justify="left" pivot="left" text_key="caseAvailableContracts" />
+			<rect depth="11" name="contractCard0" pos="24,-70" width="716" height="120" style="press, hover">
+			<sprite depth="12" name="contractCardBg0" pos="0,0" width="716" height="120" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="13" name="contractIconBg0" pos="14,-18" width="84" height="84" atlas="CaseUiAtlas" sprite="ui_icon_tile" type="sliced" fillcenter="true" />
+			<sprite depth="14" name="contractIcon0" pos="20,-24" width="72" height="72" atlas="CaseUiAtlas" sprite="cicon_target" />
+			<label depth="14" name="contractCardTitle0" pos="108,-16" width="390" height="28" font_size="19" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="14" name="contractCardDesc0" pos="108,-46" width="390" height="22" font_size="14" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="13" pos="108,-80" width="290" height="14" atlas="CaseUiAtlas" sprite="ui_bar_bg" type="sliced" fillcenter="true" />
+			<sprite depth="14" name="contractBarFill0" pos="110,-82" width="286" height="10" atlas="CaseUiAtlas" sprite="ui_bar_fill" type="filled" filldirection="horizontal" />
+			<label depth="14" name="contractCardProgress0" pos="412,-75" width="96" height="24" font_size="16" color="238,240,244,255" justify="left" pivot="left" />
+			<sprite depth="14" name="contractRewardCase0" pos="526,-32" width="56" height="56" atlas="CaseUiAtlas" sprite="case_rare" />
+			<label depth="14" name="contractCardReward0" pos="588,-44" width="58" height="32" font_size="20" color="238,240,244,255" justify="right" pivot="left" />
+			<sprite depth="14" name="contractRewardIcon0" pos="654,-42" width="36" height="36" atlas="CaseUiAtlas" sprite="token_rare" />
+			<sprite depth="95" name="hv_contractCard0" pos="0,0" width="716" height="120" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="11" name="contractCard1" pos="24,-204" width="716" height="120" style="press, hover">
+			<sprite depth="12" name="contractCardBg1" pos="0,0" width="716" height="120" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="13" name="contractIconBg1" pos="14,-18" width="84" height="84" atlas="CaseUiAtlas" sprite="ui_icon_tile" type="sliced" fillcenter="true" />
+			<sprite depth="14" name="contractIcon1" pos="20,-24" width="72" height="72" atlas="CaseUiAtlas" sprite="cicon_target" />
+			<label depth="14" name="contractCardTitle1" pos="108,-16" width="390" height="28" font_size="19" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="14" name="contractCardDesc1" pos="108,-46" width="390" height="22" font_size="14" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="13" pos="108,-80" width="290" height="14" atlas="CaseUiAtlas" sprite="ui_bar_bg" type="sliced" fillcenter="true" />
+			<sprite depth="14" name="contractBarFill1" pos="110,-82" width="286" height="10" atlas="CaseUiAtlas" sprite="ui_bar_fill" type="filled" filldirection="horizontal" />
+			<label depth="14" name="contractCardProgress1" pos="412,-75" width="96" height="24" font_size="16" color="238,240,244,255" justify="left" pivot="left" />
+			<sprite depth="14" name="contractRewardCase1" pos="526,-32" width="56" height="56" atlas="CaseUiAtlas" sprite="case_rare" />
+			<label depth="14" name="contractCardReward1" pos="588,-44" width="58" height="32" font_size="20" color="238,240,244,255" justify="right" pivot="left" />
+			<sprite depth="14" name="contractRewardIcon1" pos="654,-42" width="36" height="36" atlas="CaseUiAtlas" sprite="token_rare" />
+			<sprite depth="95" name="hv_contractCard1" pos="0,0" width="716" height="120" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="11" name="contractCard2" pos="24,-338" width="716" height="120" style="press, hover">
+			<sprite depth="12" name="contractCardBg2" pos="0,0" width="716" height="120" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="13" name="contractIconBg2" pos="14,-18" width="84" height="84" atlas="CaseUiAtlas" sprite="ui_icon_tile" type="sliced" fillcenter="true" />
+			<sprite depth="14" name="contractIcon2" pos="20,-24" width="72" height="72" atlas="CaseUiAtlas" sprite="cicon_target" />
+			<label depth="14" name="contractCardTitle2" pos="108,-16" width="390" height="28" font_size="19" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="14" name="contractCardDesc2" pos="108,-46" width="390" height="22" font_size="14" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="13" pos="108,-80" width="290" height="14" atlas="CaseUiAtlas" sprite="ui_bar_bg" type="sliced" fillcenter="true" />
+			<sprite depth="14" name="contractBarFill2" pos="110,-82" width="286" height="10" atlas="CaseUiAtlas" sprite="ui_bar_fill" type="filled" filldirection="horizontal" />
+			<label depth="14" name="contractCardProgress2" pos="412,-75" width="96" height="24" font_size="16" color="238,240,244,255" justify="left" pivot="left" />
+			<sprite depth="14" name="contractRewardCase2" pos="526,-32" width="56" height="56" atlas="CaseUiAtlas" sprite="case_rare" />
+			<label depth="14" name="contractCardReward2" pos="588,-44" width="58" height="32" font_size="20" color="238,240,244,255" justify="right" pivot="left" />
+			<sprite depth="14" name="contractRewardIcon2" pos="654,-42" width="36" height="36" atlas="CaseUiAtlas" sprite="token_rare" />
+			<sprite depth="95" name="hv_contractCard2" pos="0,0" width="716" height="120" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="11" name="contractCard3" pos="24,-472" width="716" height="120" style="press, hover">
+			<sprite depth="12" name="contractCardBg3" pos="0,0" width="716" height="120" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="13" name="contractIconBg3" pos="14,-18" width="84" height="84" atlas="CaseUiAtlas" sprite="ui_icon_tile" type="sliced" fillcenter="true" />
+			<sprite depth="14" name="contractIcon3" pos="20,-24" width="72" height="72" atlas="CaseUiAtlas" sprite="cicon_target" />
+			<label depth="14" name="contractCardTitle3" pos="108,-16" width="390" height="28" font_size="19" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="14" name="contractCardDesc3" pos="108,-46" width="390" height="22" font_size="14" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="13" pos="108,-80" width="290" height="14" atlas="CaseUiAtlas" sprite="ui_bar_bg" type="sliced" fillcenter="true" />
+			<sprite depth="14" name="contractBarFill3" pos="110,-82" width="286" height="10" atlas="CaseUiAtlas" sprite="ui_bar_fill" type="filled" filldirection="horizontal" />
+			<label depth="14" name="contractCardProgress3" pos="412,-75" width="96" height="24" font_size="16" color="238,240,244,255" justify="left" pivot="left" />
+			<sprite depth="14" name="contractRewardCase3" pos="526,-32" width="56" height="56" atlas="CaseUiAtlas" sprite="case_rare" />
+			<label depth="14" name="contractCardReward3" pos="588,-44" width="58" height="32" font_size="20" color="238,240,244,255" justify="right" pivot="left" />
+			<sprite depth="14" name="contractRewardIcon3" pos="654,-42" width="36" height="36" atlas="CaseUiAtlas" sprite="token_rare" />
+			<sprite depth="95" name="hv_contractCard3" pos="0,0" width="716" height="120" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="11" name="contractCard4" pos="24,-606" width="716" height="120" style="press, hover">
+			<sprite depth="12" name="contractCardBg4" pos="0,0" width="716" height="120" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="13" name="contractIconBg4" pos="14,-18" width="84" height="84" atlas="CaseUiAtlas" sprite="ui_icon_tile" type="sliced" fillcenter="true" />
+			<sprite depth="14" name="contractIcon4" pos="20,-24" width="72" height="72" atlas="CaseUiAtlas" sprite="cicon_target" />
+			<label depth="14" name="contractCardTitle4" pos="108,-16" width="390" height="28" font_size="19" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="14" name="contractCardDesc4" pos="108,-46" width="390" height="22" font_size="14" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="13" pos="108,-80" width="290" height="14" atlas="CaseUiAtlas" sprite="ui_bar_bg" type="sliced" fillcenter="true" />
+			<sprite depth="14" name="contractBarFill4" pos="110,-82" width="286" height="10" atlas="CaseUiAtlas" sprite="ui_bar_fill" type="filled" filldirection="horizontal" />
+			<label depth="14" name="contractCardProgress4" pos="412,-75" width="96" height="24" font_size="16" color="238,240,244,255" justify="left" pivot="left" />
+			<sprite depth="14" name="contractRewardCase4" pos="526,-32" width="56" height="56" atlas="CaseUiAtlas" sprite="case_rare" />
+			<label depth="14" name="contractCardReward4" pos="588,-44" width="58" height="32" font_size="20" color="238,240,244,255" justify="right" pivot="left" />
+			<sprite depth="14" name="contractRewardIcon4" pos="654,-42" width="36" height="36" atlas="CaseUiAtlas" sprite="token_rare" />
+			<sprite depth="95" name="hv_contractCard4" pos="0,0" width="716" height="120" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<sprite depth="8" name="detailPanelBg" pos="760,-70" width="1048" height="656" atlas="CaseUiAtlas" sprite="ui_detail" type="sliced" fillcenter="true" />
+			<sprite depth="12" name="detailIcon" pos="796,-100" width="88" height="88" atlas="CaseUiAtlas" sprite="cicon_target" />
+			<label depth="12" name="detailTitle" pos="902,-102" width="860" height="42" font_size="30" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="12" name="detailDesc" pos="902,-150" width="860" height="28" font_size="17" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="12" pos="796,-222" width="300" height="26" font_size="18" color="238,240,244,255" justify="left" pivot="left" text_key="caseProgressLabel" />
+			<sprite depth="11" pos="796,-260" width="430" height="28" atlas="CaseUiAtlas" sprite="ui_bar_bg" type="sliced" fillcenter="true" />
+			<sprite depth="12" name="detailBarFill" pos="799,-263" width="424" height="22" atlas="CaseUiAtlas" sprite="ui_bar_fill" type="filled" filldirection="horizontal" />
+			<label depth="12" name="detailProgress" pos="1242,-258" width="140" height="32" font_size="22" color="238,240,244,255" justify="left" pivot="left" />
+			<label depth="12" pos="796,-328" width="300" height="26" font_size="18" color="238,240,244,255" justify="left" pivot="left" text_key="caseRewardLabel" />
+			<sprite depth="12" name="detailRewardIcon" pos="796,-372" width="62" height="62" atlas="CaseUiAtlas" sprite="token_rare" />
+			<label depth="12" name="detailReward" pos="874,-384" width="500" height="38" font_size="24" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="786,-456" width="996" height="120" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" pos="804,-474" width="36" height="36" atlas="CaseUiAtlas" sprite="icon_info" />
+			<label depth="10" pos="852,-474" width="900" height="24" font_size="15" color="255,204,92,255" justify="left" pivot="left" text_key="caseContractsHow" />
+			<label depth="10" pos="852,-502" width="900" height="24" font_size="13" color="205,212,222,255" justify="left" pivot="left" text_key="caseContractsHowLine" overflow="shrinkcontent" />
+			<label depth="10" pos="852,-532" width="900" height="24" font_size="13" color="164,172,184,255" justify="left" pivot="left" text_key="caseContractsHowHint" overflow="shrinkcontent" />
+			<sprite depth="11" name="detailCaseArt" pos="1410,-236" width="336" height="336" atlas="CaseUiAtlas" sprite="case_rare" />
+			<rect depth="12" name="detailClaim" pos="890,-592" width="460" height="84" style="press, hover">
+			<sprite depth="13" name="detailClaimBg" pos="0,0" width="460" height="84" atlas="CaseUiAtlas" sprite="ui_button" type="sliced" fillcenter="true" />
+			<sprite depth="14" name="detailClaimGift" pos="52,-22" width="40" height="40" atlas="CaseUiAtlas" sprite="icon_gift" />
+			<label depth="14" name="detailClaimText" pos="104,-24" width="326" height="36" font_size="22" color="238,240,244,255" justify="center" pivot="left" text_key="caseClaimBig" overflow="shrinkcontent" />
+			</rect>
+			<sprite depth="8" pos="24,-778" width="440" height="84" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" pos="42,-796" width="48" height="48" atlas="CaseUiAtlas" sprite="icon_clipboard" />
+			<label depth="10" pos="104,-792" width="340" height="24" font_size="16" color="238,240,244,255" justify="left" pivot="left" text_key="caseActiveContracts" />
+			<label depth="10" name="tileActive" pos="104,-822" width="340" height="28" font_size="21" color="255,186,62,255" justify="left" pivot="left" />
+			<sprite depth="8" pos="484,-778" width="460" height="84" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" pos="502,-796" width="48" height="48" atlas="CaseUiAtlas" sprite="icon_clock" />
+			<label depth="10" pos="564,-792" width="360" height="24" font_size="16" color="238,240,244,255" justify="left" pivot="left" text_key="caseContractsResetLabel" />
+			<label depth="10" name="tileReset" pos="564,-822" width="360" height="28" font_size="21" color="255,186,62,255" justify="left" pivot="left" />
+			<sprite depth="8" pos="964,-778" width="844" height="84" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" pos="982,-796" width="48" height="48" atlas="CaseUiAtlas" sprite="icon_info" />
+			<label depth="10" pos="1046,-792" width="620" height="56" font_size="16" color="238,240,244,255" justify="left" pivot="left" text_key="caseContractsHint" />
+				</rect>
+				<rect name="pageExchange" pos="0,0" width="1832" height="886" depth="7" visible="false" ignoreparentpadding="true">
+			<label depth="10" pos="40,-24" width="800" height="36" font_size="26" color="255,186,62,255" justify="left" pivot="left" text_key="caseExchangeTitle" />
+			<rect depth="10" name="exMode0" pos="40,-78" width="306" height="56" style="press, hover">
+			<sprite depth="11" name="exModeBg0" pos="0,0" width="306" height="56" atlas="CaseUiAtlas" sprite="ui_button" type="sliced" fillcenter="true" />
+			<label depth="12" pos="153,-16" width="286" height="24" font_size="17" color="238,240,244,255" justify="center" pivot="center" text_key="caseExchangeTokens" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_exMode0" pos="0,0" width="306" height="56" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="10" name="exMode1" pos="360,-78" width="306" height="56" style="press, hover">
+			<sprite depth="11" name="exModeBg1" pos="0,0" width="306" height="56" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<label depth="12" pos="153,-16" width="286" height="24" font_size="17" color="238,240,244,255" justify="center" pivot="center" text_key="caseExchangeCases" overflow="shrinkcontent" />
+			<sprite depth="95" name="hv_exMode1" pos="0,0" width="306" height="56" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="10" name="exTier1" pos="700,-78" width="146" height="56" style="press, hover">
+			<sprite depth="11" name="exTierBg1" pos="0,0" width="146" height="56" atlas="CaseUiAtlas" sprite="ui_button" type="sliced" fillcenter="true" />
+			<label depth="12" pos="73,-16" width="130" height="24" font_size="18" color="238,240,244,255" justify="center" pivot="center" text="T1" />
+			<sprite depth="95" name="hv_exTier1" pos="0,0" width="146" height="56" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="10" name="exTier2" pos="858,-78" width="146" height="56" style="press, hover">
+			<sprite depth="11" name="exTierBg2" pos="0,0" width="146" height="56" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<label depth="12" pos="73,-16" width="130" height="24" font_size="18" color="238,240,244,255" justify="center" pivot="center" text="T2" />
+			<sprite depth="95" name="hv_exTier2" pos="0,0" width="146" height="56" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="10" name="exTier3" pos="1016,-78" width="146" height="56" style="press, hover">
+			<sprite depth="11" name="exTierBg3" pos="0,0" width="146" height="56" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<label depth="12" pos="73,-16" width="130" height="24" font_size="18" color="238,240,244,255" justify="center" pivot="center" text="T3" />
+			<sprite depth="95" name="hv_exTier3" pos="0,0" width="146" height="56" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="10" name="exTier4" pos="1174,-78" width="146" height="56" style="press, hover">
+			<sprite depth="11" name="exTierBg4" pos="0,0" width="146" height="56" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<label depth="12" pos="73,-16" width="130" height="24" font_size="18" color="238,240,244,255" justify="center" pivot="center" text="T4" />
+			<sprite depth="95" name="hv_exTier4" pos="0,0" width="146" height="56" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="10" name="exTier5" pos="1332,-78" width="146" height="56" style="press, hover">
+			<sprite depth="11" name="exTierBg5" pos="0,0" width="146" height="56" atlas="CaseUiAtlas" sprite="ui_tab_off" type="sliced" fillcenter="true" />
+			<label depth="12" pos="73,-16" width="130" height="24" font_size="18" color="238,240,244,255" justify="center" pivot="center" text="T5" />
+			<sprite depth="95" name="hv_exTier5" pos="0,0" width="146" height="56" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<sprite depth="8" pos="40,-156" width="800" height="412" atlas="CaseUiAtlas" sprite="ui_detail" type="sliced" fillcenter="true" />
+			<label depth="10" pos="72,-180" width="320" height="24" font_size="15" color="255,186,62,255" justify="left" pivot="left" text_key="caseExchangeGive" />
+			<sprite depth="9" name="exSrcTile" pos="72,-222" width="220" height="220" atlas="CaseUiAtlas" sprite="ui_icon_tile" type="sliced" fillcenter="true" />
+			<sprite depth="11" name="exSrcIcon" pos="86,-236" width="192" height="192" atlas="CaseUiAtlas" />
+			<label depth="11" name="exSrcName" pos="316,-226" width="480" height="40" font_size="26" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="11" name="exSrcHave" pos="316,-276" width="480" height="26" font_size="17" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="11" name="exSrcNeed" pos="316,-314" width="480" height="26" font_size="17" color="164,172,184,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="11" name="exSrcCount" pos="316,-366" width="480" height="56" font_size="42" color="255,186,62,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="11" name="exRate" pos="812,-430" width="200" height="28" font_size="18" color="205,212,222,255" justify="center" pivot="center" />
+			<sprite depth="8" pos="992,-156" width="800" height="412" atlas="CaseUiAtlas" sprite="ui_detail" type="sliced" fillcenter="true" />
+			<label depth="10" pos="1024,-180" width="320" height="24" font_size="15" color="255,186,62,255" justify="left" pivot="left" text_key="caseExchangeGet" />
+			<sprite depth="9" name="exDstTile" pos="1024,-222" width="220" height="220" atlas="CaseUiAtlas" sprite="ui_icon_tile" type="sliced" fillcenter="true" />
+			<sprite depth="11" name="exDstIcon" pos="1038,-236" width="192" height="192" atlas="CaseUiAtlas" />
+			<label depth="11" name="exDstName" pos="1268,-226" width="490" height="40" font_size="26" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="11" name="exDstCount" pos="1268,-286" width="490" height="56" font_size="42" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="11" name="exBalance" pos="1268,-356" width="490" height="28" font_size="17" color="164,172,184,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="40,-590" width="1712" height="108" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<label depth="10" pos="68,-614" width="220" height="28" font_size="18" color="205,212,222,255" justify="left" pivot="left" text_key="caseAmount" />
+			<rect depth="10" name="exMinus" pos="240,-606" width="62" height="54" style="press, hover">
+			<sprite depth="11" pos="0,0" width="62" height="54" atlas="CaseUiAtlas" sprite="ui_btn_sec" type="sliced" fillcenter="true" />
+			<label depth="12" pos="31,-13" width="56" height="28" font_size="24" color="238,240,244,255" justify="center" pivot="center" text="-" />
+			<sprite depth="95" name="hv_exMinus" pos="0,0" width="62" height="54" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="10" name="exPlus" pos="318,-606" width="62" height="54" style="press, hover">
+			<sprite depth="11" pos="0,0" width="62" height="54" atlas="CaseUiAtlas" sprite="ui_btn_sec" type="sliced" fillcenter="true" />
+			<label depth="12" pos="31,-13" width="56" height="28" font_size="24" color="238,240,244,255" justify="center" pivot="center" text="+" />
+			<sprite depth="95" name="hv_exPlus" pos="0,0" width="62" height="54" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<label depth="10" name="exAmount" pos="404,-612" width="160" height="40" font_size="28" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<rect depth="10" name="exConfirm" pos="620,-606" width="420" height="76" style="press, hover">
+			<sprite depth="11" pos="0,0" width="420" height="76" atlas="CaseUiAtlas" sprite="ui_button" type="sliced" fillcenter="true" />
+			<label depth="12" pos="210,-24" width="380" height="30" font_size="22" color="238,240,244,255" justify="center" pivot="center" text_key="caseConfirm" />
+			<sprite depth="95" name="hv_exConfirm" pos="0,0" width="420" height="76" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<label depth="10" name="exPreview" pos="40,-722" width="1200" height="36" font_size="24" color="255,186,62,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="10" name="exNotice" pos="40,-766" width="1600" height="30" font_size="18" color="255,154,134,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="10" pos="40,-812" width="1680" height="26" font_size="16" color="164,172,184,255" justify="left" pivot="left" text_key="caseExchangeHint" overflow="shrinkcontent" />
+				</rect>
+				<rect name="pageCollection" pos="0,0" width="1832" height="886" depth="7" visible="false" ignoreparentpadding="true">
+			<label depth="10" pos="36,-24" width="700" height="36" font_size="24" color="255,186,62,255" justify="left" pivot="left" text_key="caseCollectionTitle" />
+			<rect depth="10" name="colTier1" pos="36,-74" width="160" height="52" style="press, hover">
+			<sprite depth="11" name="colTierBg1" pos="0,0" width="160" height="52" atlas="CaseUiAtlas" sprite="ui_button" type="sliced" fillcenter="true" />
+			<label depth="12" pos="80,-15" width="140" height="22" font_size="17" color="238,240,244,255" justify="center" pivot="center" text="T1" />
+			<sprite depth="95" name="hv_colTier1" pos="0,0" width="160" height="52" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="10" name="colTier2" pos="212,-74" width="160" height="52" style="press, hover">
+			<sprite depth="11" name="colTierBg2" pos="0,0" width="160" height="52" atlas="CaseUiAtlas" sprite="ui_button" type="sliced" fillcenter="true" />
+			<label depth="12" pos="80,-15" width="140" height="22" font_size="17" color="238,240,244,255" justify="center" pivot="center" text="T2" />
+			<sprite depth="95" name="hv_colTier2" pos="0,0" width="160" height="52" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="10" name="colTier3" pos="388,-74" width="160" height="52" style="press, hover">
+			<sprite depth="11" name="colTierBg3" pos="0,0" width="160" height="52" atlas="CaseUiAtlas" sprite="ui_button" type="sliced" fillcenter="true" />
+			<label depth="12" pos="80,-15" width="140" height="22" font_size="17" color="238,240,244,255" justify="center" pivot="center" text="T3" />
+			<sprite depth="95" name="hv_colTier3" pos="0,0" width="160" height="52" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="10" name="colTier4" pos="564,-74" width="160" height="52" style="press, hover">
+			<sprite depth="11" name="colTierBg4" pos="0,0" width="160" height="52" atlas="CaseUiAtlas" sprite="ui_button" type="sliced" fillcenter="true" />
+			<label depth="12" pos="80,-15" width="140" height="22" font_size="17" color="238,240,244,255" justify="center" pivot="center" text="T4" />
+			<sprite depth="95" name="hv_colTier4" pos="0,0" width="160" height="52" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="10" name="colTier5" pos="740,-74" width="160" height="52" style="press, hover">
+			<sprite depth="11" name="colTierBg5" pos="0,0" width="160" height="52" atlas="CaseUiAtlas" sprite="ui_button" type="sliced" fillcenter="true" />
+			<label depth="12" pos="80,-15" width="140" height="22" font_size="17" color="238,240,244,255" justify="center" pivot="center" text="T5" />
+			<sprite depth="95" name="hv_colTier5" pos="0,0" width="160" height="52" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<label depth="10" name="colProgress" pos="1796,-84" width="700" height="32" font_size="20" color="238,240,244,255" justify="right" pivot="right" />
+			<sprite depth="8" name="colBg0" pos="36,-150" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon0" pos="101,-162" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind0" pos="101,-162" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName0" pos="46,-252" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg1" pos="262,-150" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon1" pos="327,-162" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind1" pos="327,-162" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName1" pos="272,-252" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg2" pos="488,-150" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon2" pos="553,-162" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind2" pos="553,-162" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName2" pos="498,-252" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg3" pos="714,-150" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon3" pos="779,-162" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind3" pos="779,-162" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName3" pos="724,-252" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg4" pos="940,-150" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon4" pos="1005,-162" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind4" pos="1005,-162" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName4" pos="950,-252" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg5" pos="1166,-150" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon5" pos="1231,-162" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind5" pos="1231,-162" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName5" pos="1176,-252" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg6" pos="1392,-150" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon6" pos="1457,-162" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind6" pos="1457,-162" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName6" pos="1402,-252" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg7" pos="1618,-150" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon7" pos="1683,-162" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind7" pos="1683,-162" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName7" pos="1628,-252" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg8" pos="36,-314" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon8" pos="101,-326" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind8" pos="101,-326" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName8" pos="46,-416" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg9" pos="262,-314" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon9" pos="327,-326" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind9" pos="327,-326" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName9" pos="272,-416" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg10" pos="488,-314" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon10" pos="553,-326" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind10" pos="553,-326" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName10" pos="498,-416" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg11" pos="714,-314" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon11" pos="779,-326" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind11" pos="779,-326" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName11" pos="724,-416" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg12" pos="940,-314" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon12" pos="1005,-326" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind12" pos="1005,-326" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName12" pos="950,-416" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg13" pos="1166,-314" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon13" pos="1231,-326" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind13" pos="1231,-326" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName13" pos="1176,-416" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg14" pos="1392,-314" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon14" pos="1457,-326" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind14" pos="1457,-326" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName14" pos="1402,-416" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg15" pos="1618,-314" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon15" pos="1683,-326" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind15" pos="1683,-326" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName15" pos="1628,-416" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg16" pos="36,-478" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon16" pos="101,-490" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind16" pos="101,-490" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName16" pos="46,-580" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg17" pos="262,-478" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon17" pos="327,-490" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind17" pos="327,-490" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName17" pos="272,-580" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg18" pos="488,-478" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon18" pos="553,-490" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind18" pos="553,-490" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName18" pos="498,-580" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg19" pos="714,-478" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon19" pos="779,-490" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind19" pos="779,-490" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName19" pos="724,-580" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg20" pos="940,-478" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon20" pos="1005,-490" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind20" pos="1005,-490" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName20" pos="950,-580" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg21" pos="1166,-478" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon21" pos="1231,-490" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind21" pos="1231,-490" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName21" pos="1176,-580" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg22" pos="1392,-478" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon22" pos="1457,-490" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind22" pos="1457,-490" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName22" pos="1402,-580" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg23" pos="1618,-478" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon23" pos="1683,-490" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind23" pos="1683,-490" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName23" pos="1628,-580" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg24" pos="36,-642" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon24" pos="101,-654" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind24" pos="101,-654" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName24" pos="46,-744" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg25" pos="262,-642" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon25" pos="327,-654" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind25" pos="327,-654" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName25" pos="272,-744" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg26" pos="488,-642" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon26" pos="553,-654" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind26" pos="553,-654" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName26" pos="498,-744" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg27" pos="714,-642" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon27" pos="779,-654" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind27" pos="779,-654" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName27" pos="724,-744" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg28" pos="940,-642" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon28" pos="1005,-654" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind28" pos="1005,-654" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName28" pos="950,-744" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg29" pos="1166,-642" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon29" pos="1231,-654" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind29" pos="1231,-654" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName29" pos="1176,-744" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg30" pos="1392,-642" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon30" pos="1457,-654" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind30" pos="1457,-654" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName30" pos="1402,-744" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="8" name="colBg31" pos="1618,-642" width="214" height="148" atlas="CaseUiAtlas" sprite="ui_card" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="colIcon31" pos="1683,-654" width="84" height="84" atlas="ItemIconAtlas" sprite="kind_missing" visible="false" />
+			<sprite depth="11" name="colKind31" pos="1683,-654" width="84" height="84" atlas="CaseUiAtlas" sprite="kind_missing" />
+			<label depth="10" name="colName31" pos="1628,-744" width="194" height="40" font_size="14" color="238,240,244,255" justify="center" pivot="left" overflow="shrinkcontent" />
+			<label depth="10" pos="36,-826" width="1600" height="26" font_size="15" color="164,172,184,255" justify="left" pivot="left" text_key="caseCollectionHint" />
+				</rect>
+				<rect name="pageHistory" pos="0,0" width="1832" height="886" depth="7" visible="false" ignoreparentpadding="true">
+			<sprite depth="8" pos="24,-24" width="876" height="838" atlas="CaseUiAtlas" sprite="ui_detail" type="sliced" fillcenter="true" />
+			<sprite depth="8" pos="924,-24" width="884" height="838" atlas="CaseUiAtlas" sprite="ui_detail" type="sliced" fillcenter="true" />
+			<label depth="10" pos="52,-46" width="820" height="34" font_size="24" color="255,186,62,255" justify="left" pivot="left" text_key="caseStatsTitle" />
+			<label depth="10" pos="952,-46" width="820" height="34" font_size="24" color="255,186,62,255" justify="left" pivot="left" text_key="caseHistoryTitle" />
+			<sprite depth="9" name="kpiTile0" pos="40,-92" width="272" height="112" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" pos="58,-106" width="38" height="38" atlas="CaseUiAtlas" sprite="icon_roulette" />
+			<label depth="10" pos="104,-112" width="200" height="22" font_size="13" color="138,146,158,255" justify="left" pivot="left" text_key="caseStatSpins" overflow="shrinkcontent" />
+			<label depth="10" name="kpiVal0" pos="58,-148" width="240" height="46" font_size="32" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" name="kpiTile1" pos="320,-92" width="272" height="112" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" pos="338,-106" width="38" height="38" atlas="CaseUiAtlas" sprite="cicon_skull" />
+			<label depth="10" pos="384,-112" width="200" height="22" font_size="13" color="138,146,158,255" justify="left" pivot="left" text_key="caseKpiRare" overflow="shrinkcontent" />
+			<label depth="10" name="kpiVal1" pos="338,-148" width="240" height="46" font_size="32" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" name="kpiTile2" pos="600,-92" width="272" height="112" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" pos="618,-106" width="38" height="38" atlas="CaseUiAtlas" sprite="icon_trophy" />
+			<label depth="10" pos="664,-112" width="200" height="22" font_size="13" color="138,146,158,255" justify="left" pivot="left" text_key="caseKpiBest" overflow="shrinkcontent" />
+			<label depth="10" name="kpiVal2" pos="618,-148" width="240" height="46" font_size="32" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="40,-228" width="844" height="56" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<label depth="10" pos="56,-244" width="60" height="24" font_size="16" color="238,240,244,255" justify="left" pivot="left" text="T1" />
+			<label depth="10" name="statTierVal1" pos="118,-244" width="250" height="24" font_size="15" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="380,-250" width="372" height="12" atlas="CaseUiAtlas" sprite="ui_bar_bg" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="statBar1" pos="381,-249" width="370" height="10" atlas="CaseUiAtlas" sprite="ui_bar_fill" type="filled" filldirection="horizontal" />
+			<label depth="10" name="statTierPity1" pos="764,-244" width="110" height="24" font_size="13" color="164,172,184,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="40,-292" width="844" height="56" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<label depth="10" pos="56,-308" width="60" height="24" font_size="16" color="238,240,244,255" justify="left" pivot="left" text="T2" />
+			<label depth="10" name="statTierVal2" pos="118,-308" width="250" height="24" font_size="15" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="380,-314" width="372" height="12" atlas="CaseUiAtlas" sprite="ui_bar_bg" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="statBar2" pos="381,-313" width="370" height="10" atlas="CaseUiAtlas" sprite="ui_bar_fill" type="filled" filldirection="horizontal" />
+			<label depth="10" name="statTierPity2" pos="764,-308" width="110" height="24" font_size="13" color="164,172,184,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="40,-356" width="844" height="56" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<label depth="10" pos="56,-372" width="60" height="24" font_size="16" color="238,240,244,255" justify="left" pivot="left" text="T3" />
+			<label depth="10" name="statTierVal3" pos="118,-372" width="250" height="24" font_size="15" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="380,-378" width="372" height="12" atlas="CaseUiAtlas" sprite="ui_bar_bg" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="statBar3" pos="381,-377" width="370" height="10" atlas="CaseUiAtlas" sprite="ui_bar_fill" type="filled" filldirection="horizontal" />
+			<label depth="10" name="statTierPity3" pos="764,-372" width="110" height="24" font_size="13" color="164,172,184,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="40,-420" width="844" height="56" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<label depth="10" pos="56,-436" width="60" height="24" font_size="16" color="238,240,244,255" justify="left" pivot="left" text="T4" />
+			<label depth="10" name="statTierVal4" pos="118,-436" width="250" height="24" font_size="15" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="380,-442" width="372" height="12" atlas="CaseUiAtlas" sprite="ui_bar_bg" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="statBar4" pos="381,-441" width="370" height="10" atlas="CaseUiAtlas" sprite="ui_bar_fill" type="filled" filldirection="horizontal" />
+			<label depth="10" name="statTierPity4" pos="764,-436" width="110" height="24" font_size="13" color="164,172,184,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="40,-484" width="844" height="56" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<label depth="10" pos="56,-500" width="60" height="24" font_size="16" color="238,240,244,255" justify="left" pivot="left" text="T5" />
+			<label depth="10" name="statTierVal5" pos="118,-500" width="250" height="24" font_size="15" color="205,212,222,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="380,-506" width="372" height="12" atlas="CaseUiAtlas" sprite="ui_bar_bg" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="statBar5" pos="381,-505" width="370" height="10" atlas="CaseUiAtlas" sprite="ui_bar_fill" type="filled" filldirection="horizontal" />
+			<label depth="10" name="statTierPity5" pos="764,-500" width="110" height="24" font_size="13" color="164,172,184,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<label depth="10" pos="40,-566" width="700" height="24" font_size="16" color="138,146,158,255" justify="left" pivot="left" text_key="caseJackpotsLabel" />
+			<sprite depth="9" pos="40,-596" width="272" height="84" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<label depth="10" pos="56,-610" width="240" height="20" font_size="13" color="138,146,158,255" justify="left" pivot="left" text_key="caseJackZombie" />
+			<label depth="10" name="jackZ" pos="56,-636" width="240" height="34" font_size="26" color="255,186,62,255" justify="left" pivot="left" />
+			<sprite depth="9" pos="324,-596" width="272" height="84" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<label depth="10" pos="340,-610" width="240" height="20" font_size="13" color="138,146,158,255" justify="left" pivot="left" text_key="caseJackHorde" />
+			<label depth="10" name="jackH" pos="340,-636" width="240" height="34" font_size="26" color="255,186,62,255" justify="left" pivot="left" />
+			<sprite depth="9" pos="608,-596" width="272" height="84" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<label depth="10" pos="624,-610" width="240" height="20" font_size="13" color="138,146,158,255" justify="left" pivot="left" text_key="caseJackDemolisher" />
+			<label depth="10" name="jackD" pos="624,-636" width="240" height="34" font_size="26" color="255,186,62,255" justify="left" pivot="left" />
+			<label depth="10" pos="40,-712" width="844" height="26" font_size="14" color="164,172,184,255" justify="left" pivot="left" text_key="caseStatsHint" overflow="shrinkcontent" />
+			<sprite depth="9" pos="948,-100" width="836" height="50" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="histAccent0" pos="950,-96" width="5" height="42" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<label depth="10" name="histLine0" pos="966,-111" width="800" height="28" font_size="16" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="948,-160" width="836" height="50" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="histAccent1" pos="950,-156" width="5" height="42" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<label depth="10" name="histLine1" pos="966,-171" width="800" height="28" font_size="16" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="948,-220" width="836" height="50" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="histAccent2" pos="950,-216" width="5" height="42" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<label depth="10" name="histLine2" pos="966,-231" width="800" height="28" font_size="16" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="948,-280" width="836" height="50" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="histAccent3" pos="950,-276" width="5" height="42" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<label depth="10" name="histLine3" pos="966,-291" width="800" height="28" font_size="16" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="948,-340" width="836" height="50" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="histAccent4" pos="950,-336" width="5" height="42" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<label depth="10" name="histLine4" pos="966,-351" width="800" height="28" font_size="16" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="948,-400" width="836" height="50" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="histAccent5" pos="950,-396" width="5" height="42" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<label depth="10" name="histLine5" pos="966,-411" width="800" height="28" font_size="16" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="948,-460" width="836" height="50" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="histAccent6" pos="950,-456" width="5" height="42" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<label depth="10" name="histLine6" pos="966,-471" width="800" height="28" font_size="16" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="948,-520" width="836" height="50" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="histAccent7" pos="950,-516" width="5" height="42" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<label depth="10" name="histLine7" pos="966,-531" width="800" height="28" font_size="16" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="948,-580" width="836" height="50" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="histAccent8" pos="950,-576" width="5" height="42" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<label depth="10" name="histLine8" pos="966,-591" width="800" height="28" font_size="16" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="948,-640" width="836" height="50" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="histAccent9" pos="950,-636" width="5" height="42" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<label depth="10" name="histLine9" pos="966,-651" width="800" height="28" font_size="16" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="948,-700" width="836" height="50" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="histAccent10" pos="950,-696" width="5" height="42" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<label depth="10" name="histLine10" pos="966,-711" width="800" height="28" font_size="16" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+			<sprite depth="9" pos="948,-760" width="836" height="50" atlas="CaseUiAtlas" sprite="ui_tile" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="histAccent11" pos="950,-756" width="5" height="42" atlas="CaseUiAtlas" sprite="ui_line" color="255,186,62,255" />
+			<label depth="10" name="histLine11" pos="966,-771" width="800" height="28" font_size="16" color="238,240,244,255" justify="left" pivot="left" overflow="shrinkcontent" />
+				</rect>
+				<rect name="pageSound" pos="0,0" width="1832" height="886" depth="7" visible="false" ignoreparentpadding="true">
+			<sprite depth="8" pos="24,-24" width="1784" height="838" atlas="CaseUiAtlas" sprite="ui_detail" type="sliced" fillcenter="true" />
+			<label depth="10" pos="60,-50" width="800" height="36" font_size="26" color="255,186,62,255" justify="left" pivot="left" text_key="caseSettingsTitle" />
+			<label depth="10" pos="60,-108" width="600" height="24" font_size="16" color="255,204,92,255" justify="left" pivot="left" text_key="caseSoundTitle" />
+			<sprite depth="10" pos="60,-132" width="1660" height="1" atlas="CaseUiAtlas" sprite="ui_line" color="255,255,255,40" />
+			<rect depth="10" name="sndToggle" pos="60,-152" width="340" height="66" style="press, hover">
+			<sprite depth="11" name="sndToggleBg" pos="0,0" width="340" height="66" atlas="CaseUiAtlas" sprite="ui_button" type="sliced" fillcenter="true" />
+			<sprite depth="12" pos="14,-16" width="34" height="34" atlas="CaseUiAtlas" sprite="icon_volume" />
+			<label depth="12" name="sndToggleText" pos="170,-20" width="320" height="28" font_size="20" color="238,240,244,255" justify="center" pivot="center" text_key="caseSoundOn" />
+			<sprite depth="95" name="hv_sndToggle" pos="0,0" width="340" height="66" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<label depth="10" pos="60,-252" width="180" height="28" font_size="17" color="205,212,222,255" justify="left" pivot="left" text_key="caseSoundVolume" />
+			<rect depth="10" name="sndMinus" pos="240,-242" width="58" height="48" style="press, hover">
+			<sprite depth="11" pos="0,0" width="58" height="48" atlas="CaseUiAtlas" sprite="ui_btn_sec" type="sliced" fillcenter="true" />
+			<label depth="12" pos="29,-11" width="52" height="28" font_size="22" color="238,240,244,255" justify="center" pivot="center" text="-" />
+			<sprite depth="95" name="hv_sndMinus" pos="0,0" width="58" height="48" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<rect depth="10" name="sndPlus" pos="306,-242" width="58" height="48" style="press, hover">
+			<sprite depth="11" pos="0,0" width="58" height="48" atlas="CaseUiAtlas" sprite="ui_btn_sec" type="sliced" fillcenter="true" />
+			<label depth="12" pos="29,-11" width="52" height="28" font_size="22" color="238,240,244,255" justify="center" pivot="center" text="+" />
+			<sprite depth="95" name="hv_sndPlus" pos="0,0" width="58" height="48" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<label depth="10" name="sndValue" pos="384,-248" width="120" height="36" font_size="22" color="238,240,244,255" justify="left" pivot="left" />
+			<sprite depth="9" pos="520,-248" width="900" height="16" atlas="CaseUiAtlas" sprite="ui_bar_bg" type="sliced" fillcenter="true" />
+			<sprite depth="10" name="sndFill" pos="521,-247" width="898" height="14" atlas="CaseUiAtlas" sprite="ui_bar_fill" type="filled" filldirection="horizontal" />
+			<label depth="10" pos="60,-296" width="1200" height="22" font_size="13" color="138,146,158,255" justify="left" pivot="left" text_key="caseSoundHint" overflow="shrinkcontent" />
+			<label depth="10" pos="60,-340" width="600" height="24" font_size="16" color="255,204,92,255" justify="left" pivot="left" text_key="caseInterfaceTitle" />
+			<sprite depth="10" pos="60,-364" width="1660" height="1" atlas="CaseUiAtlas" sprite="ui_line" color="255,255,255,40" />
+			<label depth="10" pos="60,-468" width="600" height="24" font_size="16" color="255,204,92,255" justify="left" pivot="left" text_key="caseControlsTitle" />
+			<sprite depth="10" pos="60,-492" width="1660" height="1" atlas="CaseUiAtlas" sprite="ui_line" color="255,255,255,40" />
+			<sprite depth="10" pos="60,-516" width="54" height="34" atlas="CaseUiAtlas" sprite="ui_key" />
+			<label depth="10" pos="132,-514" width="900" height="26" font_size="16" color="205,212,222,255" justify="left" pivot="left" text_key="caseKeyOpen" />
+			<sprite depth="10" pos="60,-570" width="54" height="34" atlas="CaseUiAtlas" sprite="ui_key" />
+			<label depth="10" pos="132,-568" width="900" height="26" font_size="16" color="205,212,222,255" justify="left" pivot="left" text_key="caseKeyFast" />
+			<sprite depth="10" pos="60,-624" width="54" height="34" atlas="CaseUiAtlas" sprite="ui_key" />
+			<label depth="10" pos="132,-622" width="900" height="26" font_size="16" color="205,212,222,255" justify="left" pivot="left" text_key="caseKeyClose" />
+			<label depth="10" pos="60,-692" width="600" height="24" font_size="16" color="255,204,92,255" justify="left" pivot="left" text_key="caseResetTitle" />
+			<sprite depth="10" pos="60,-716" width="1660" height="1" atlas="CaseUiAtlas" sprite="ui_line" color="255,255,255,40" />
+			<rect depth="10" name="sndReset" pos="60,-740" width="420" height="62" style="press, hover">
+			<sprite depth="11" pos="0,0" width="420" height="62" atlas="CaseUiAtlas" sprite="ui_btn_sec" type="sliced" fillcenter="true" />
+			<sprite depth="12" pos="16,-14" width="32" height="32" atlas="CaseUiAtlas" sprite="icon_reset" />
+			<label depth="12" pos="210,-18" width="380" height="28" font_size="18" color="238,240,244,255" justify="center" pivot="center" text_key="caseResetUi" />
+			<sprite depth="95" name="hv_sndReset" pos="0,0" width="420" height="62" atlas="CaseUiAtlas" sprite="ui_hover" type="sliced" fillcenter="true" visible="false" />
+			</rect>
+			<label depth="10" pos="500,-756" width="800" height="24" font_size="13" color="138,146,158,255" justify="left" pivot="left" text_key="caseResetHint" overflow="shrinkcontent" />
+				</rect>
+			</rect>
+		</window>
+	</append>
+</configs>

@@ -1,0 +1,46 @@
+# Temporary files and audit dirs
+_tmp/
+.tmp-nexus/
+.workbuddy-ai/
+_audit_decomp/
+_audit_decomp2/
+backup-saves/
+__pycache__/
+
+# Embedded Python installation
+Python/
+
+# Installed mod copy (deployed separately)
+mod/
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# Images and screenshots
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# Build artifacts
+bin/
+obj/
+*.dll
+*.pdb
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# IDE
+.vs/
+.vscode/
+*.user
+
+# Python cache
+*.pyc
+*.pyo

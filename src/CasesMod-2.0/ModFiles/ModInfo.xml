@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+	<Name value="CasesMod" />
+	<DisplayName value="Case Roulette" />
+	<Version value="3.0" />
+	<Description value="CS2-style case roulette for 7 Days to Die V3.3 / V3.4: five tiers of cases and tokens in a casino-style native XUi window with sound, boosted gear, zombie jackpot, wandering horde. Spin with a token via Use. Single player, host or dedicated server (same mod version on the server and on every client). / Рулетка кейсов в стиле CS2 для 7 Days to Die V3.3 / V3.4: пять тиров кейсов и жетонов, казино-окно на нативном XUi со звуком, усиленные предметы, зомби-джекпот и бродячая орда. Крутить жетоном через «Использовать». Одиночная игра, хост или выделенный сервер (одна версия мода на сервере и у всех игроков). Gears drop rates: New Game or Continue Game, Mods tab, Mods World Settings / Шансы через Gears: новая игра или продолжение, вкладка Mods, Mods World Settings." />
+	<Author value="r3bels" />
+	<Website value="" />
+</xml>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<WorldLoot
+  tokenCommon="8" caseCommon="4.25"
+  tokenUncommon="5.25" caseUncommon="2.5"
+  tokenRare="11" caseRare="5"
+  tokenLegendary="5" caseLegendary="2"
+  tokenEpic="18" caseEpic="8" />

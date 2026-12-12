@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configs>
+	<!-- Своя группа окон: открывается из CaseUiNative по имени caseOpening.
+	     Контроллер висит на самом окне (как в AutoCraft), группа остаётся штатной. -->
+	<conditional>
+		<if cond="xpath('/xui/window_group[@name=&quot;caseOpening&quot;]/@name') != null">
+			<remove xpath="/xui/window_group[@name='caseOpening']" />
+		</if>
+	</conditional>
+	<append xpath="/xui">
+		<window_group name="caseOpening" defaultselected="btnOpen" close_compass_on_open="true" always_update="true">
+			<window name="windowCaseOpening" />
+		</window_group>
+	</append>
+</configs>

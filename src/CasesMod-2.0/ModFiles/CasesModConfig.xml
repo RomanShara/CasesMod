@@ -1,0 +1,318 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<CasesMod>
+  <General
+    enabled="true"
+    debug="false"
+    animDuration="4.5"      
+    stripCells="31"        
+    stopIndex="20"
+    allowSkip="true"
+    fastOpen="false" />
+
+  <Zombie
+    distanceMin="8"
+    distanceMax="15"
+    countMultiplier="1.0"
+    horde="true"
+    consolidationItem="ammo9mmBulletBall"
+    consolidationCount="20" />
+
+  <Magnitude enabled="true" />
+
+  <Sound
+    enabled="true"
+    volume="0.8" />
+
+  <Progress enabled="true" historyLimit="20" />
+
+  <Pity
+    enabled="false"
+    threshold="10"
+    step="0.15"
+    maxMult="4"
+    rareWeightMax="5" />
+
+  <Announcements
+    enabled="true"
+    epic="true"
+    legendary="false"
+    demolisher="true"
+    horde="true"
+    zombie="false" />
+
+  <Exchange tokensPerCase="3" casesPerUpgrade="3" />
+
+  <Contracts enabled="true">
+    <Contract id="spins5" type="spins" target="5" reward="caseTokenCommon" count="1" title="Open 5 cases" />
+    <Contract id="rare3" type="rare" target="3" reward="caseTokenRare" count="1" title="Win 3 rare rewards" />
+    <Contract id="epic1" type="epic" target="1" reward="caseTokenLegendary" count="1" title="Win an Epic reward" />
+    <Contract id="horde1" type="horde" target="1" reward="caseTokenEpic" count="1" title="Call a wandering horde" />
+    <Contract id="demolisher1" type="demolisher" target="1" reward="caseTokenEpic" count="1" title="Wake the Demolisher" />
+  </Contracts>
+
+  <Scanner
+    enabled="true"
+    defaultWeight="8"
+    share="50"
+    maxPerCase="120"
+    blacklist="admin,test,parts,quest,challenge,cnt,zpack,casemod_,sphere,candle,terrainmodeler,blockrepl">
+    <Category name="weapon" weight="10" />
+    <Category name="tool" weight="8" />
+    <Category name="armor" weight="8" />
+    <Category name="ammo" weight="6" />
+    <Category name="mod" weight="8" />
+    <Category name="resource" weight="4" />
+
+    <Count category="ammo" value="30" />
+    <Count category="resource" value="50" />
+
+    <TechType name="T0" case="1" />
+    <TechType name="T1" case="1" />
+    <TechType name="T2" case="2" />
+    <TechType name="T3" case="3" />
+
+    <ScoreTier tier="1" max="600" />
+    <ScoreTier tier="2" max="2200" />
+    <ScoreTier tier="3" max="6000" />
+    <ScoreTier tier="4" max="15000" />
+
+    <Rarity word="legend" mult="3.0" />
+    <Rarity word="t5" mult="3.0" />
+    <Rarity word="super" mult="2.5" />
+    <Rarity word="god" mult="2.5" />
+    <Rarity word="hero" mult="2.5" />
+    <Rarity word="ultra" mult="2.5" />
+    <Rarity word="t4" mult="2.0" />
+    <Rarity word="elite" mult="2.0" />
+    <Rarity word="diamond" mult="2.0" />
+
+    <Promote top="5" tiers="1" />
+
+    <TierRule prefix="nsGodSteel" case="5" />
+    <TierRule prefix="nsHero" case="5" />
+    <TierRule prefix="nsLonginus" case="5" />
+    <TierRule prefix="Ark" case="5" />
+    <TierRule prefix="nsWGS" case="4" />
+    <TierRule prefix="nsWAN" case="4" />
+    <TierRule prefix="nsWHV" case="4" />
+    <TierRule prefix="nsGun" case="4" />
+    <TierRule prefix="nsRelic" case="4" />
+    <TierRule prefix="nsCoreKnife" case="3" />
+    <TierRule prefix="nsTool" case="3" />
+
+  </Scanner>
+
+  <Cases>
+    <Case tier="1" id="Common" token="caseTokenCommon" caseItem="caseCommon"
+          qualityMin="1" qualityMax="2" zombieChance="15" zombieCount="4" boostChance="5"
+          zombiePool="zombieArlene">
+      <Reward kind="item" name="ammo9mmBulletBall" count="40" weight="26" category="ammo" />
+      <Reward kind="item" name="ammoShotgunShell" count="12" weight="20" category="ammo" />
+      <Reward kind="item" name="ammo9mmBulletHP" count="30" weight="8" category="ammo" />
+      <Reward kind="item" name="foodCanChili" count="3" weight="14" category="consumable" />
+      <Reward kind="item" name="medicalBandage" count="3" weight="14" category="consumable" />
+      <Reward kind="item" name="resourceWood" count="150" weight="12" category="resource" />
+      <Reward kind="item" name="resourceScrapIron" count="80" weight="12" category="resource" />
+      <Reward kind="item" name="resourceCloth" count="40" weight="10" category="resource" />
+      <Reward kind="item" name="resourceForgedIron" count="20" weight="8" category="resource" />
+      <Reward kind="item" name="resourceCropAloeLeaf" count="10" weight="6" category="resource" />
+      <Reward kind="item" name="gunHandgunT0PipePistol" count="1" weight="8" category="weapon" />
+      <Reward kind="item" name="gunShotgunT0PipeShotgun" count="1" weight="8" category="weapon" />
+      <Reward kind="item" name="gunRifleT0PipeRifle" count="1" weight="7" category="weapon" />
+      <Reward kind="item" name="gunMGT0PipeMachineGun" count="1" weight="7" category="weapon" />
+      <Reward kind="item" name="gunBowT0PrimitiveBow" count="1" weight="7" category="weapon" />
+      <Reward kind="item" name="meleeWpnClubT0WoodenClub" count="1" weight="8" category="weapon" />
+      <Reward kind="item" name="meleeWpnBladeT0BoneKnife" count="1" weight="8" category="weapon" />
+      <Reward kind="item" name="meleeWpnSpearT0StoneSpear" count="1" weight="6" category="weapon" />
+      <Reward kind="item" name="meleeWpnSledgeT0StoneSledgehammer" count="1" weight="6" category="weapon" />
+      <Reward kind="item" name="meleeWpnKnucklesT0LeatherKnuckles" count="1" weight="6" category="weapon" />
+      <Reward kind="item" name="meleeToolRepairT0StoneAxe" count="1" weight="5" category="tool" />
+      <Reward kind="item" name="meleeToolShovelT0StoneShovel" count="1" weight="5" category="tool" />
+      <Reward kind="item" name="meleeToolRepairT1ClawHammer" count="1" weight="6" category="tool" />
+      <Reward kind="item" name="armorPrimitiveHelmet" count="1" weight="6" category="armor" />
+      <Reward kind="item" name="armorPrimitiveOutfit" count="1" weight="6" category="armor" />
+      <Reward kind="item" name="armorPrimitiveGloves" count="1" weight="5" category="armor" />
+      <Reward kind="item" name="armorPrimitiveBoots" count="1" weight="5" category="armor" />
+      <Reward kind="item" name="modGunMagazineExtender" count="1" weight="5" category="mod" />
+      <Reward kind="item" name="modArmorStoragePocket" count="1" weight="5" category="mod" />
+      <Reward kind="item" name="modMeleeWoodSplitter" count="1" weight="5" category="mod" />
+    
+      <Extra chance="12">
+        <Reward kind="container" name="cntLootChestHeroInsecureT1" weight="50" />
+        <Reward kind="container" name="cntWallSafeInsecure" weight="30" />
+        <Reward kind="book" name="1" weight="20" />
+      </Extra>
+    </Case>
+
+    <Case tier="2" id="Uncommon" token="caseTokenUncommon" caseItem="caseUncommon"
+          qualityMin="3" qualityMax="3" zombieChance="12" zombieCount="7" boostChance="15"
+          zombiePool="zombieArlene,zombieBoe">
+      <Reward kind="item" name="gunHandgunT1Pistol" count="1" weight="16" category="weapon" />
+      <Reward kind="item" name="gunShotgunT1DoubleBarrel" count="1" weight="14" category="weapon" />
+      <Reward kind="item" name="gunBowT1IronCrossbow" count="1" weight="7" category="weapon" />
+      <Reward kind="item" name="meleeWpnBladeT1HuntingKnife" count="1" weight="10" category="weapon" />
+      <Reward kind="item" name="meleeWpnClubT1BaseballBat" count="1" weight="10" category="weapon" />
+      <Reward kind="item" name="meleeWpnSledgeT1IronSledgehammer" count="1" weight="7" category="weapon" />
+      <Reward kind="item" name="meleeWpnKnucklesT1IronKnuckles" count="1" weight="7" category="weapon" />
+      <Reward kind="item" name="meleeWpnSpearT1IronSpear" count="1" weight="7" category="weapon" />
+      <Reward kind="item" name="meleeToolAxeT1IronFireaxe" count="1" weight="8" category="tool" />
+      <Reward kind="item" name="meleeToolShovelT1IronShovel" count="1" weight="6" category="tool" />
+      <Reward kind="item" name="meleeToolPickT1IronPickaxe" count="1" weight="6" category="tool" />
+      <Reward kind="item" name="meleeToolSalvageT1Wrench" count="1" weight="5" category="tool" />
+      <Reward kind="item" name="ammo9mmBulletBall" count="80" weight="12" category="ammo" />
+      <Reward kind="item" name="ammoShotgunShell" count="24" weight="8" category="ammo" />
+      <Reward kind="item" name="ammoShotgunSlug" count="24" weight="7" category="ammo" />
+      <Reward kind="item" name="ammo762mmBulletBall" count="60" weight="7" category="ammo" />
+      <Reward kind="item" name="resourceForgedIron" count="60" weight="12" category="resource" />
+      <Reward kind="item" name="resourceScrapPolymers" count="30" weight="10" category="resource" />
+      <Reward kind="item" name="resourceDuctTape" count="15" weight="8" category="resource" />
+      <Reward kind="item" name="resourceMechanicalParts" count="15" weight="8" category="resource" />
+      <Reward kind="item" name="resourceGunPowder" count="100" weight="8" category="resource" />
+      <Reward kind="item" name="drugPainkillers" count="2" weight="6" category="consumable" />
+      <Reward kind="item" name="medicalFirstAidKit" count="2" weight="4" category="consumable" />
+      <Reward kind="item" name="modGunMagazineExtenderSchematic" count="1" weight="5" category="mod" />
+      <Reward kind="item" name="modGunReflexSightSchematic" count="1" weight="3" category="mod" />
+      <Reward kind="item" name="armorAthleticHelmet" count="1" weight="6" category="armor" />
+      <Reward kind="item" name="armorPreacherOutfit" count="1" weight="6" category="armor" />
+      <Reward kind="item" name="armorEnforcerHelmet" count="1" weight="5" category="armor" />
+      <Reward kind="item" name="armorEnforcerOutfit" count="1" weight="5" category="armor" />
+      <Reward kind="item" name="modGunScopeSmall" count="1" weight="5" category="mod" />
+      <Reward kind="item" name="modArmorPlatingBasic" count="1" weight="5" category="mod" />
+      <Reward kind="item" name="modMeleeSerratedBlade" count="1" weight="5" category="mod" />
+    
+      <Extra chance="14">
+        <Reward kind="container" name="cntLootChestHeroInsecureT2" weight="45" />
+        <Reward kind="container" name="cntWallSafeInsecure" weight="30" />
+        <Reward kind="book" name="2" weight="25" />
+      </Extra>
+    </Case>
+
+    <Case tier="3" id="Rare" token="caseTokenRare" caseItem="caseRare"
+          qualityMin="4" qualityMax="4" zombieChance="10" zombieCount="11" boostChance="25"
+          zombiePool="zombieBoe,zombieNurse,zombieSpider">
+      <Reward kind="item" name="gunRifleT1HuntingRifle" count="1" weight="14" category="weapon" />
+      <Reward kind="item" name="gunMGT1AK47" count="1" weight="12" category="weapon" />
+      <Reward kind="item" name="meleeWpnBladeT3Machete" count="1" weight="10" category="weapon" />
+      <Reward kind="item" name="meleeWpnKnucklesT3SteelKnuckles" count="1" weight="7" category="weapon" />
+      <Reward kind="item" name="meleeWpnSledgeT1IronSledgehammer" count="1" weight="6" category="weapon" />
+      <Reward kind="item" name="meleeToolAxeT2SteelAxe" count="1" weight="8" category="tool" />
+      <Reward kind="item" name="meleeToolPickT2SteelPickaxe" count="1" weight="8" category="tool" />
+      <Reward kind="item" name="meleeToolSalvageT2Ratchet" count="1" weight="6" category="tool" />
+      <Reward kind="item" name="meleeToolShovelT2SteelShovel" count="1" weight="6" category="tool" />
+      <Reward kind="item" name="meleeWpnSpearT1IronSpear" count="1" weight="6" category="weapon" />
+      <Reward kind="item" name="ammo762mmBulletBall" count="80" weight="12" category="ammo" />
+      <Reward kind="item" name="ammo762mmBulletHP" count="80" weight="8" category="ammo" />
+      <Reward kind="item" name="resourceForgedSteel" count="40" weight="12" category="resource" />
+      <Reward kind="item" name="resourceScrapPolymers" count="40" weight="9" category="resource" />
+      <Reward kind="item" name="resourceMechanicalParts" count="25" weight="9" category="resource" />
+      <Reward kind="item" name="resourceElectricParts" count="25" weight="9" category="resource" />
+      <Reward kind="item" name="resourceSpring" count="15" weight="8" category="resource" />
+      <Reward kind="item" name="resourceGunPowder" count="150" weight="8" category="resource" />
+      <Reward kind="skillpoints" name="" count="1" weight="10" category="special" />
+      <Reward kind="skillpoints" name="" count="2" weight="5" category="special" />
+      <Reward kind="buff" name="twitch_buffLearner" count="1" weight="8" category="special" />
+      <Reward kind="item" name="modGunSoundSuppressorSilencerSchematic" count="1" weight="4" category="mod" />
+      <Reward kind="item" name="meleeToolAxeT1IronFireaxe" count="1" weight="3" category="tool" />
+      <Reward kind="item" name="armorFarmerHelmet" count="1" weight="6" category="armor" />
+      <Reward kind="item" name="armorScavengerOutfit" count="1" weight="6" category="armor" />
+      <Reward kind="item" name="armorRangerHelmet" count="1" weight="5" category="armor" />
+      <Reward kind="item" name="armorRogueOutfit" count="1" weight="5" category="armor" />
+      <Reward kind="item" name="modGunReflexSight" count="1" weight="5" category="mod" />
+      <Reward kind="item" name="modArmorPlatingReinforced" count="1" weight="5" category="mod" />
+      <Reward kind="item" name="modMeleeFortifyingGrip" count="1" weight="5" category="mod" />
+    
+      <Extra chance="16">
+        <Reward kind="container" name="cntLootChestHeroInsecure" weight="45" />
+        <Reward kind="container" name="cntGunSafeInsecure" weight="30" />
+        <Reward kind="book" name="3" weight="25" />
+      </Extra>
+    </Case>
+
+    <Case tier="4" id="Legendary" token="caseTokenLegendary" caseItem="caseLegendary"
+          qualityMin="5" qualityMax="5" zombieChance="10" zombieCount="15" boostChance="40"
+          zombiePool="zombieArleneFeral,zombieBoeFeral,zombieMarlene">
+      <Reward kind="item" name="gunHandgunT2Magnum44" count="1" weight="13" category="weapon" />
+      <Reward kind="item" name="gunShotgunT2PumpShotgun" count="1" weight="12" category="weapon" />
+      <Reward kind="item" name="gunRifleT2LeverActionRifle" count="1" weight="11" category="weapon" />
+      <Reward kind="item" name="gunHandgunT3SMG5" count="1" weight="9" category="weapon" />
+      <Reward kind="item" name="gunBowT3CompoundCrossbow" count="1" weight="8" category="weapon" />
+      <Reward kind="item" name="meleeWpnBatonT2StunBaton" count="1" weight="9" category="weapon" />
+      <Reward kind="item" name="meleeWpnClubT3SteelClub" count="1" weight="8" category="weapon" />
+      <Reward kind="item" name="meleeWpnKnucklesT3SteelKnuckles" count="1" weight="7" category="weapon" />
+      <Reward kind="item" name="meleeToolSalvageT2Ratchet" count="1" weight="6" category="tool" />
+      <Reward kind="item" name="meleeToolSalvageT3ImpactDriver" count="1" weight="6" category="tool" />
+      <Reward kind="item" name="ammo762mmBulletBall" count="150" weight="10" category="ammo" />
+      <Reward kind="item" name="ammo44MagnumBulletHP" count="80" weight="7" category="ammo" />
+      <Reward kind="item" name="resourceForgedSteel" count="80" weight="12" category="resource" />
+      <Reward kind="item" name="resourceScrapPolymers" count="60" weight="10" category="resource" />
+      <Reward kind="item" name="resourceOilShale" count="60" weight="8" category="resource" />
+      <Reward kind="item" name="resourceElectricParts" count="40" weight="8" category="resource" />
+      <Reward kind="item" name="resourceLegendaryParts" count="2" weight="5" category="resource" />
+      <Reward kind="skillpoints" name="" count="2" weight="10" category="special" />
+      <Reward kind="skillpoints" name="" count="4" weight="4" category="special" />
+      <Reward kind="buff" name="twitch_buffLooter" count="1" weight="7" category="special" />
+      <Reward kind="item" name="modGunMagazineExtenderSchematic" count="1" weight="5" category="mod" />
+      <Reward kind="item" name="modGunScopeMediumSchematic" count="1" weight="3" category="mod" />
+      <Reward kind="item" name="gunMGT1AK47" count="1" weight="4" category="weapon" />
+      <Reward kind="item" name="armorCommandoHelmet" count="1" weight="6" category="armor" />
+      <Reward kind="item" name="armorBikerOutfit" count="1" weight="6" category="armor" />
+      <Reward kind="item" name="armorRaiderHelmet" count="1" weight="5" category="armor" />
+      <Reward kind="item" name="armorLumberjackOutfit" count="1" weight="5" category="armor" />
+      <Reward kind="item" name="modGunScopeMedium" count="1" weight="5" category="mod" />
+      <Reward kind="item" name="modArmorMuffledConnectors" count="1" weight="5" category="mod" />
+      <Reward kind="item" name="modMeleeFiremansAxeMod" count="1" weight="5" category="mod" />
+    
+      <Extra chance="18">
+        <Reward kind="container" name="cntHardenedChestInsecure" weight="45" />
+        <Reward kind="container" name="cntGunSafeInsecure" weight="30" />
+        <Reward kind="book" name="4" weight="25" />
+      </Extra>
+    </Case>
+
+    <Case tier="5" id="Epic" token="caseTokenEpic" caseItem="caseEpic"
+          qualityMin="6" qualityMax="6" zombieChance="8" zombieCount="20" boostChance="60"
+          zombiePool="zombieArleneFeral,zombieBoeFeral,zombieSpider">
+      <Reward kind="item" name="gunMGT3M60" count="1" weight="12" category="weapon" />
+      <Reward kind="item" name="gunRifleT3SniperRifle" count="1" weight="11" category="weapon" />
+      <Reward kind="item" name="gunShotgunT3AutoShotgun" count="1" weight="10" category="weapon" />
+      <Reward kind="item" name="gunHandgunT3DesertVulture" count="1" weight="9" category="weapon" />
+      <Reward kind="item" name="gunExplosivesT3RocketLauncher" count="1" weight="8" category="weapon" />
+      <Reward kind="item" name="gunBowT3CompoundBow" count="1" weight="7" category="weapon" />
+      <Reward kind="item" name="meleeWpnSledgeT3SteelSledgehammer" count="1" weight="8" category="weapon" />
+      <Reward kind="item" name="meleeWpnSpearT3SteelSpear" count="1" weight="7" category="weapon" />
+      <Reward kind="item" name="meleeWpnKnucklesT3SteelKnuckles" count="1" weight="6" category="weapon" />
+      <Reward kind="item" name="meleeToolAxeT3Chainsaw" count="1" weight="6" category="tool" />
+      <Reward kind="item" name="meleeToolPickT3Auger" count="1" weight="5" category="tool" />
+      <Reward kind="item" name="meleeToolSalvageT3ImpactDriver" count="1" weight="5" category="tool" />
+      <Reward kind="item" name="ammo762mmBulletBall" count="250" weight="9" category="ammo" />
+      <Reward kind="item" name="ammoRocketHE" count="5" weight="6" category="ammo" />
+      <Reward kind="item" name="resourceForgedSteel" count="150" weight="12" category="resource" />
+      <Reward kind="item" name="resourceForgedIron" count="200" weight="10" category="resource" />
+      <Reward kind="item" name="resourceScrapPolymers" count="120" weight="8" category="resource" />
+      <Reward kind="item" name="resourceGunPowder" count="300" weight="8" category="resource" />
+      <Reward kind="item" name="resourceLegendaryParts" count="5" weight="6" category="resource" />
+      <Reward kind="skillpoints" name="" count="3" weight="10" category="special" />
+      <Reward kind="skillpoints" name="" count="5" weight="5" category="special" />
+      <Reward kind="buff" name="twitch_buffXPGain" count="1" weight="6" category="special" />
+      <Reward kind="buff" name="twitch_buffHarvester" count="1" weight="5" category="special" />
+      <Reward kind="horde" name="" count="1" weight="24" category="special" />
+      <Reward kind="demolisher" name="" count="10" weight="10" category="demolisher" />
+      <Reward kind="item" name="modGunMagazineExtenderSchematic" count="1" weight="3" category="mod" />
+      <Reward kind="item" name="modGunScopeLargeSchematic" count="1" weight="2" category="mod" />
+      <Reward kind="item" name="armorNomadHelmet" count="1" weight="6" category="armor" />
+      <Reward kind="item" name="armorMinerOutfit" count="1" weight="6" category="armor" />
+      <Reward kind="item" name="armorAssassinHelmet" count="1" weight="5" category="armor" />
+      <Reward kind="item" name="armorAssassinOutfit" count="1" weight="5" category="armor" />
+      <Reward kind="item" name="modGunScopeLarge" count="1" weight="5" category="mod" />
+      <Reward kind="item" name="modArmorQuadStoragePocket" count="1" weight="5" category="mod" />
+      <Reward kind="item" name="modMeleeTemperedBlade" count="1" weight="5" category="mod" />
+    
+      <Extra chance="20">
+        <Reward kind="container" name="cntHardenedChestInsecureT5" weight="45" />
+        <Reward kind="container" name="cntGunSafeInsecure" weight="25" />
+        <Reward kind="airdrop" name="sc_General" weight="20" />
+        <Reward kind="book" name="5" weight="10" />
+      </Extra>
+    </Case>
+  </Cases>
+</CasesMod>

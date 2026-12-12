@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModSettings version="2">
+  <World>
+    <Category name="WorldLoot" displayKey="caseGearsWorldLoot">
+      <Caption key="caseGearsWorldLootCaption" />
+      <Description key="caseGearsWorldLootDesc" />
+      <Slider name="CommonCoin" displayKey="caseGearsCommonCoin" type="float" defaultValue="8%">
+        <Incremental increment="0.25%" minValue="0%" maxValue="100%" />
+        <Formatter ui="0.##%" serialize="0.00" />
+      </Slider>
+      <Slider name="CommonCase" displayKey="caseGearsCommonCase" type="float" defaultValue="4.25%">
+        <Incremental increment="0.25%" minValue="0%" maxValue="100%" />
+        <Formatter ui="0.##%" serialize="0.00" />
+      </Slider>
+      <Slider name="UncommonCoin" displayKey="caseGearsUncommonCoin" type="float" defaultValue="5.25%">
+        <Incremental increment="0.25%" minValue="0%" maxValue="100%" />
+        <Formatter ui="0.##%" serialize="0.00" />
+      </Slider>
+      <Slider name="UncommonCase" displayKey="caseGearsUncommonCase" type="float" defaultValue="2.5%">
+        <Incremental increment="0.25%" minValue="0%" maxValue="100%" />
+        <Formatter ui="0.##%" serialize="0.00" />
+      </Slider>
+      <Slider name="RareCoin" displayKey="caseGearsRareCoin" type="float" defaultValue="11%">
+        <Incremental increment="0.25%" minValue="0%" maxValue="100%" />
+        <Formatter ui="0.##%" serialize="0.00" />
+      </Slider>
+      <Slider name="RareCase" displayKey="caseGearsRareCase" type="float" defaultValue="5%">
+        <Incremental increment="0.25%" minValue="0%" maxValue="100%" />
+        <Formatter ui="0.##%" serialize="0.00" />
+      </Slider>
+      <Slider name="LegendaryCoin" displayKey="caseGearsLegendaryCoin" type="float" defaultValue="5%">
+        <Incremental increment="0.25%" minValue="0%" maxValue="100%" />
+        <Formatter ui="0.##%" serialize="0.00" />
+      </Slider>
+      <Slider name="LegendaryCase" displayKey="caseGearsLegendaryCase" type="float" defaultValue="2%">
+        <Incremental increment="0.25%" minValue="0%" maxValue="100%" />
+        <Formatter ui="0.##%" serialize="0.00" />
+      </Slider>
+      <Slider name="EpicCoin" displayKey="caseGearsEpicCoin" type="float" defaultValue="18%">
+        <Incremental increment="0.25%" minValue="0%" maxValue="100%" />
+        <Formatter ui="0.##%" serialize="0.00" />
+      </Slider>
+      <Slider name="EpicCase" displayKey="caseGearsEpicCase" type="float" defaultValue="8%">
+        <Incremental increment="0.25%" minValue="0%" maxValue="100%" />
+        <Formatter ui="0.##%" serialize="0.00" />
+      </Slider>
+    </Category>
+  </World>
+</ModSettings>

@@ -1,0 +1,36 @@
+﻿<settings>
+	<!-- 9-срез для панелей нативного окна. Границы меньше половины спрайта. -->
+	<sprite name="ui_window" borderleft="28" borderright="28" bordertop="28" borderbottom="28" />
+	<sprite name="ui_panel" borderleft="14" borderright="14" bordertop="14" borderbottom="14" />
+	<sprite name="ui_plate" borderleft="20" borderright="20" bordertop="20" borderbottom="20" />
+	<sprite name="ui_chip" borderleft="14" borderright="14" bordertop="14" borderbottom="14" />
+	<sprite name="ui_cell" borderleft="12" borderright="12" bordertop="12" borderbottom="12" />
+	<sprite name="ui_rail" borderleft="8" borderright="8" bordertop="8" borderbottom="8" />
+	<sprite name="ui_button" borderleft="20" borderright="20" bordertop="18" borderbottom="18" />
+	<sprite name="ui_button_off" borderleft="20" borderright="20" bordertop="18" borderbottom="18" />
+	<sprite name="ui_btn_sec" borderleft="20" borderright="20" bordertop="18" borderbottom="18" />
+	<sprite name="ui_tab_on" borderleft="18" borderright="18" bordertop="18" borderbottom="8" />
+	<sprite name="ui_tab_off" borderleft="18" borderright="18" bordertop="18" borderbottom="8" />
+	<sprite name="ui_card" borderleft="18" borderright="18" bordertop="18" borderbottom="18" />
+	<sprite name="ui_card_sel" borderleft="18" borderright="18" bordertop="18" borderbottom="18" />
+	<sprite name="ui_detail" borderleft="22" borderright="22" bordertop="22" borderbottom="22" />
+	<sprite name="ui_tile" borderleft="16" borderright="16" bordertop="16" borderbottom="16" />
+	<sprite name="ui_tabbar" borderleft="18" borderright="18" bordertop="10" borderbottom="10" />
+	<sprite name="ui_icon_tile" borderleft="18" borderright="18" bordertop="18" borderbottom="18" />
+	<sprite name="ui_bar_bg" borderleft="8" borderright="8" bordertop="6" borderbottom="6" />
+	<sprite name="ui_neon_panel" borderleft="12" borderright="12" bordertop="12" borderbottom="12" />
+	<sprite name="ui_chance" borderleft="12" borderright="12" bordertop="12" borderbottom="12" />
+	<sprite name="ui_badge" borderleft="14" borderright="14" bordertop="14" borderbottom="14" />
+	<sprite name="ui_band_purple" borderleft="14" borderright="14" bordertop="14" borderbottom="14" />
+	<sprite name="ui_hero_glass" borderleft="16" borderright="16" bordertop="16" borderbottom="16" />
+	<sprite name="ui_cell_weapon" borderleft="14" borderright="14" bordertop="14" borderbottom="14" />
+	<sprite name="ui_cell_armor" borderleft="14" borderright="14" bordertop="14" borderbottom="14" />
+	<sprite name="ui_cell_ammo" borderleft="14" borderright="14" bordertop="14" borderbottom="14" />
+	<sprite name="ui_cell_resource" borderleft="14" borderright="14" bordertop="14" borderbottom="14" />
+	<sprite name="ui_cell_mod" borderleft="14" borderright="14" bordertop="14" borderbottom="14" />
+	<sprite name="ui_cell_consumable" borderleft="14" borderright="14" bordertop="14" borderbottom="14" />
+	<sprite name="ui_cell_special" borderleft="14" borderright="14" bordertop="14" borderbottom="14" />
+	<sprite name="ui_cell_zombie" borderleft="14" borderright="14" bordertop="14" borderbottom="14" />
+	<sprite name="ui_cell_pointer" borderleft="14" borderright="14" bordertop="14" borderbottom="14" />
+	<sprite name="ui_hover" borderleft="18" borderright="18" bordertop="18" borderbottom="18" />
+</settings>
