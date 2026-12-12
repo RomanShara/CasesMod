@@ -14,7 +14,7 @@ import shutil
 import subprocess
 import sys
 
-ROOT = r"D:\AI_Work\CasesMod"
+ROOT = r"G:\CasesMod"
 SRC_DIR = os.path.join(ROOT, "mod", "Zzzzzzzzzzzzzzzz_CasesMod")          # эталон в репозитории
 BUILT = os.path.join(ROOT, "src", "CasesMod-2.0", "bin", "Debug", "net48", "CasesMod.dll")
 GAME_MOD = r"E:\7 Days To Die\Mods\Zzzzzzzzzzzzzzzz_CasesMod"
