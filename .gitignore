@@ -1,3 +1,10 @@
+# Removed from repo
+nexus/
+tests/
+docs/*
+!docs/screenshots/
+!docs/screenshots/*.png
+
 # Private / personal files
 PROGRESS.md
 MEMORY.md
