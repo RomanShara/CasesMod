@@ -1,5 +1,7 @@
 # Case Roulette
 
+![Banner](docs/screenshots/banner.png)
+
 A CS2-style case roulette mod for 7 Days to Die (V3.3 / V3.4). Five tiers of cases and tokens, a casino-style native XUi window with sound, boosted gear, zombie jackpot and wandering horde.
 
 Spin with a token via Use. Single player, host or dedicated server (same mod version on the server and on every client).
@@ -20,21 +22,13 @@ Spin with a token via Use. Single player, host or dedicated server (same mod ver
 
 ## Screenshots
 
-| Roulette | Result |
-|---|---|
-| ![Roulette](docs/screenshots/01-roulette.png) | ![Result](docs/screenshots/02-result.png) |
+![Header](docs/screenshots/header.png)
 
-| Contracts | Exchange |
-|---|---|
-| ![Contracts](docs/screenshots/03-contracts.png) | ![Exchange](docs/screenshots/04-exchange.png) |
+![Cases](docs/screenshots/poster-cases.png)
 
-| Collection | Statistics |
-|---|---|
-| ![Collection](docs/screenshots/05-collection.png) | ![History](docs/screenshots/06-history.png) |
+![Tokens](docs/screenshots/poster-tokens.png)
 
-| Settings |
-|---|
-| ![Settings](docs/screenshots/07-settings.png) |
+![How to get cases and tokens](docs/screenshots/poster-howto.png)
 
 ## Requirements
 
@@ -67,15 +61,12 @@ py -3 scripts/deploy_mod.py --no-build
 src/CasesMod          C# mod source (net48)
 src/CasesMod-2.0      active development version
 scripts               build, deploy, static checks, generators
-docs                  documentation, audits, screenshots
-nexus                 Nexus store page text and images
-tests                 unit tests (CaseProgress)
-tools                 helper scripts
+docs/screenshots      UI screenshots for README
 ```
 
 ## Getting cases and tokens
 
-Cases and tokens are crafted at a workbench, found in safes and buried treasure, or bought from traders. See [GETTING-CASES-AND-TOKENS.md](docs/GETTING-CASES-AND-TOKENS.md) for details.
+Cases and tokens are crafted at a workbench, found in safes and buried treasure, or bought from traders. Cases and tokens are crafted at a workbench, found in safes and buried treasure, or bought from traders.
 
 ## License
 
