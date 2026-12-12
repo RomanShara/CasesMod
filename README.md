@@ -44,6 +44,22 @@ mod/...         Game resources for the ready mod (XML, XUi, localization, textur
 
 Cases and tokens are crafted at a workbench, found in safes and buried treasure, or bought from traders.
 
+## Screenshots
+
+| Roulette result | Contracts |
+|---|---|
+| ![Roulette result](screenshots/01-roulette-result.jpg) | ![Contracts](screenshots/02-contracts.jpg) |
+
+| Exchange | Collection |
+|---|---|
+| ![Exchange](screenshots/03-exchange.jpg) | ![Collection](screenshots/04-collection.jpg) |
+
+| Statistics | Settings |
+|---|---|
+| ![Statistics](screenshots/05-statistics.jpg) | ![Settings](screenshots/06-settings.jpg) |
+
+![Roulette open](screenshots/07-roulette-open.jpg)
+
 ## License
 
 Case Roulette Proprietary License, see [LICENSE](LICENSE).
