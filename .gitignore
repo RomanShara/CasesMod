@@ -1,6 +1,8 @@
 # Removed from repo
 nexus/
 tests/
+art/
+tools/
 docs/*
 !docs/screenshots/
 !docs/screenshots/*.png
