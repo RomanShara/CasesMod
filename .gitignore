@@ -53,3 +53,6 @@ desktop.ini
 # Python cache
 *.pyc
 *.pyo
+
+# Test output
+test_output*.txt
