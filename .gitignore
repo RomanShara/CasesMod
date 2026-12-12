@@ -1,3 +1,11 @@
+# Private / personal files
+PROGRESS.md
+MEMORY.md
+CHANGES-RU-EN.md
+changelog-nexus.txt
+description-nexus.txt
+Case_Roulette_ideas_development.pdf
+
 # Temporary files and audit dirs
 _tmp/
 .tmp-nexus/
